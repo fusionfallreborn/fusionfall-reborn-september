@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/fusionfallreborn/fusionfall-reborn/releases/latest">
+  <a href="https://github.com/fusionfallreborn/fusionfall-reborn-september/releases/tag/v1.0.1">
     <img src="https://img.shields.io/github/v/release/fusionfallreborn/fusionfall-reborn?label=Download%20Latest&style=for-the-badge&color=4cc71e" alt="Download FusionFall Reborn Latest Release">
   </a>
   <img src="https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Linux%20Server-0f86cf?style=for-the-badge" alt="Platform Windows x64 and Linux">
@@ -24,7 +24,7 @@
 
 Looking to **download FusionFall** or **download FusionFall Reborn** for instant offline singleplayer without configuring a database, web host, or account server?
 
-1. Open the **[Releases page](https://github.com/fusionfallreborn/fusionfall-reborn/releases/latest)** and download **`FusionFall-Reborn-Singleplayer-v1.0.1-win64.zip`**.
+1. Open the **[Releases page](https://github.com/fusionfallreborn/fusionfall-reborn-september/releases/tag/v1.0.1)** and download **`FusionFall-Reborn-Singleplayer-v1.0.1-win64.zip`**.
 2. Extract the entire ZIP to a normal writable folder (for example `C:\Games\FusionFall-Reborn\`; avoid `Program Files` so portable saves stay next to the `.exe`).
 3. Double-click **`FusionFall Reborn.exe`**, wait ~2–3 seconds until all three green status lights turn on, and click **PLAY NOW**.
    - On the in-game login screen, click **CREATE A NEW ACCOUNT** and pick any username (4+ characters) and password (8+ characters). Your account is saved locally on your PC inside `saves\save.db` with bcrypt password hashing.
