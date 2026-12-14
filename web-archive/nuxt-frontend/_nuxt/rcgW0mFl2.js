@@ -1,0 +1,1 @@
+import{t as e}from"./DF75jrdw.js";import{t}from"./Cci7DyWN.js";function n(){let{playerPath:n}=e(),{state:r}=t();return e=>n(e,r.value?.server??``)}export{n as t};

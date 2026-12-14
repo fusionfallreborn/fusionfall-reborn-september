@@ -1,0 +1,1 @@
+{"id":797,"name":"Ranger Joey","comment":"Hey, are you that kid from the past? I heard all about you!","icon":{"type":10,"number":60,"custom":false},"spawns":1,"service":"","gives":0,"kind":"Mission giver","missions":[{"id":510,"name":"Eddy Money","level":3,"typeName":"Mission","role":"ends"}],"stock":{"sells":[],"trades":[]}}

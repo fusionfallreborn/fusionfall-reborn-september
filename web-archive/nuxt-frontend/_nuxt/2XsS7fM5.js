@@ -1,0 +1,1 @@
+var e={heart:{glyph:`❤️`,label:`Love it`},wow:{glyph:`😮`,label:`Surprising`},fire:{glyph:`🔥`,label:`Fire`},sad:{glyph:`😢`,label:`Sad`},angry:{glyph:`😠`,label:`Angry`},laugh:{glyph:`😂`,label:`Funny`}},t=[`heart`,`wow`,`fire`,`sad`,`angry`,`laugh`];export{t as n,e as t};

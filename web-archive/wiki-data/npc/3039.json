@@ -1,0 +1,1 @@
+{"id":3039,"name":"Agent Lundsberg","comment":"","icon":{"type":10,"number":30,"custom":false},"spawns":1,"service":"","gives":0,"kind":"Mission giver","missions":[{"id":516,"name":"Scary Monsters","level":3,"typeName":"Nano","role":"ends"}],"stock":{"sells":[],"trades":[]}}

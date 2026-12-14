@@ -1,0 +1,1 @@
+{"id":3273,"name":"Numbuh 1337","comment":"There's a Fusion hanging out inside our training area. I'm sure of it!","icon":{"type":10,"number":114,"custom":false},"spawns":1,"service":"","gives":1,"kind":"Mission giver","missions":[{"id":509,"name":"Gum Drop","level":2,"typeName":"Mission","role":"gives"}],"stock":{"sells":[],"trades":[]}}

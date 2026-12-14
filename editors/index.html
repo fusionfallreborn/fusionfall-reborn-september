@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FusionFall Reborn - Local Content Studio</title>
+  <style>
+    :root { --bg: #081322; --card: #0f223b; --line: #1e4b7a; --accent: #35d4ff; --text: #ebf6ff; --muted: #8cb2d4; }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: radial-gradient(circle at top, #123154, var(--bg) 60%); color: var(--text); min-height: 100vh; padding: 36px 24px; }
+    .wrap { max-width: 980px; margin: 0 auto; }
+    h1 { margin: 0 0 8px; font-size: 28px; letter-spacing: 0.04em; color: var(--accent); }
+    p.sub { margin: 0 0 28px; color: var(--muted); line-height: 1.5; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+    a.card { display: block; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px 20px; transition: transform .12s ease, border-color .12s ease; }
+    a.card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .card h2 { margin: 0 0 6px; font-size: 18px; color: #fff; }
+    .card p { margin: 0; font-size: 14px; color: var(--muted); line-height: 1.45; }
+    .note { margin-top: 26px; padding: 14px 16px; border-radius: 10px; background: rgba(15,34,59,.7); border: 1px solid rgba(53,212,255,.25); font-size: 13px; color: var(--muted); }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>FusionFall Reborn Local Content Studio</h1>
+    <p class="sub">Five recovered browser-based FusionFall Reborn editors running strictly on <code>127.0.0.1</code>. All edits save as isolated drafts under <code>editors/.drafts/</code>.</p>
+    <div class="grid">
+      <a class="card" href="/mapeditor/"><h2>World &amp; Map Overlay Editor</h2><p>Edit terrain splats, water planes, lighting/sky presets, regions, FX boxes, custom props, collision, and NPC placements.</p></a>
+      <a class="card" href="/modeleditor/"><h2>Models &amp; Items Editor</h2><p>Inspect and adjust item fits, FBX imports, hair rigs and weights, weapon trails, icons, textures, and Human NPC looks.</p></a>
+      <a class="card" href="/nanoeditor/"><h2>Nano Editor</h2><p>Preview animated Nanos, retarget clips, edit rig documents, swap textures, and configure sound events.</p></a>
+      <a class="card" href="/effecteditor/"><h2>Effects Editor</h2><p>Author particle and VFX overrides, custom effect definitions, presets, and textures with a mannequin preview.</p></a>
+      <a class="card" href="/uieditor/"><h2>UI Layout Editor</h2><p>Edit interface layouts visually on a canvas with all 11 recovered screen templates (HUD, inventory, journal, map, GM panel).</p></a>
+    </div>
+    <div class="note">See <code>web-archive/</code> for the remaining 19 recovered Nuxt staff/admin frontend screens, 37 public/wiki routes, 1,341 Wiki JSON snapshots, promo media, and the complete API contract audit (<code>web-archive/contracts/CONTRACTS.md</code>).</div>
+  </div>
+</body>
+</html>

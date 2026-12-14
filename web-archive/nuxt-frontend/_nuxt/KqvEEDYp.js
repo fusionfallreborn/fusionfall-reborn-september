@@ -1,0 +1,1 @@
+var e=[{value:`news`,label:`News`},{value:`update`,label:`Update`},{value:`event`,label:`Event`},{value:`maintenance`,label:`Maintenance`}];function t(t){return e.find(e=>e.value===t)?.label??`News`}function n(t){return`ff-kind is-${e.some(e=>e.value===t)?t:`news`}`}export{n,t as r,e as t};

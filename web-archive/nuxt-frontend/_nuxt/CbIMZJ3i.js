@@ -1,0 +1,1 @@
+import{L as e}from"./BqD-V2Yx.js";function t(){let{enableWebClient:t}=e().public;return{webClientEnabled:t!==!1&&String(t)!==`false`}}export{t};

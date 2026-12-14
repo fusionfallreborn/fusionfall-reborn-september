@@ -1,0 +1,1 @@
+import{d as e}from"./BqD-V2Yx.js";import{t}from"./B_6Ft_U-.js";import{n}from"./C3gUmLh7.js";function r(){let{mobile:r}=n(),i=t(`mobile-gate`,()=>!1);function a(){return r.value?(i.value=!0,!0):!1}async function o(){i.value=!1,await e(`/`)}return{mobile:r,showing:i,stop:a,dismiss:o}}export{r as t};

@@ -1,0 +1,433 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "World HUD (player, minimap, chat, quickslots)",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Label1",
+      "type": "label",
+      "rect": {
+        "x": 157,
+        "y": 535,
+        "w": 32,
+        "h": 13
+      },
+      "text": "50%",
+      "style": {
+        "size": 11,
+        "color": "rgb(207, 216, 230)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label2",
+      "type": "label",
+      "rect": {
+        "x": 157,
+        "y": 554,
+        "w": 32,
+        "h": 13
+      },
+      "text": "50%",
+      "style": {
+        "size": 11,
+        "color": "rgb(207, 216, 230)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label3",
+      "type": "label",
+      "rect": {
+        "x": 250,
+        "y": 626,
+        "w": 500,
+        "h": 38
+      },
+      "text": "WASD move · Q/E or arrows turn · Space jump · Tab weapon · F8 freecam · drag to look · wheel or +/- zoom · F3 debug · ESC character select",
+      "style": {
+        "size": 12,
+        "color": "rgb(147, 161, 184)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image4",
+      "type": "image",
+      "rect": {
+        "x": 943,
+        "y": 64,
+        "w": 18,
+        "h": 18
+      },
+      "texture": "FFRGui/Main/plus_but.png"
+    },
+    {
+      "id": "Image5",
+      "type": "image",
+      "rect": {
+        "x": 943,
+        "y": 88,
+        "w": 18,
+        "h": 18
+      },
+      "texture": "FFRGui/Main/minus_but.png"
+    },
+    {
+      "id": "Label6",
+      "type": "label",
+      "rect": {
+        "x": 866,
+        "y": 122,
+        "w": 104,
+        "h": 50
+      },
+      "text": "Tech Square",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label7",
+      "type": "label",
+      "rect": {
+        "x": 865,
+        "y": 121,
+        "w": 104,
+        "h": 50
+      },
+      "text": "Tech Square",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 254, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label8",
+      "type": "label",
+      "rect": {
+        "x": 60,
+        "y": 9,
+        "w": 190,
+        "h": 16
+      },
+      "text": "Test Hero",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label9",
+      "type": "label",
+      "rect": {
+        "x": 90,
+        "y": 32,
+        "w": 60,
+        "h": 16
+      },
+      "text": "12",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image10",
+      "type": "image",
+      "rect": {
+        "x": 58,
+        "y": 23,
+        "w": 140,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Plate11",
+      "type": "sliced",
+      "rect": {
+        "x": 0,
+        "y": 556,
+        "w": 280,
+        "h": 120
+      },
+      "texture": "FFRGui/Main/chat_back.png",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "Label12",
+      "type": "label",
+      "rect": {
+        "x": 5,
+        "y": 556,
+        "w": 60,
+        "h": 25
+      },
+      "text": "ALL",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label13",
+      "type": "label",
+      "rect": {
+        "x": 5,
+        "y": 616,
+        "w": 270,
+        "h": 30
+      },
+      "text": "[09:28] System: Offline mode: nothing you type leaves this browser.",
+      "style": {
+        "size": 12,
+        "color": "rgb(225, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image14",
+      "type": "image",
+      "rect": {
+        "x": 853,
+        "y": 571,
+        "w": 42,
+        "h": 6
+      },
+      "texture": "FFRGui/Main/nano_st_bar.png"
+    },
+    {
+      "id": "Image15",
+      "type": "image",
+      "rect": {
+        "x": 854,
+        "y": 572,
+        "w": 26,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Image16",
+      "type": "image",
+      "rect": {
+        "x": 930,
+        "y": 571,
+        "w": 42,
+        "h": 6
+      },
+      "texture": "FFRGui/Main/nano_st_bar.png"
+    },
+    {
+      "id": "Image17",
+      "type": "image",
+      "rect": {
+        "x": 931,
+        "y": 572,
+        "w": 6,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Image18",
+      "type": "image",
+      "rect": {
+        "x": 676,
+        "y": 591,
+        "w": 76,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/potion_counter.png"
+    },
+    {
+      "id": "Label19",
+      "type": "label",
+      "rect": {
+        "x": 688,
+        "y": 598,
+        "w": 76,
+        "h": 29
+      },
+      "text": "3300",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 254, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Image20",
+      "type": "image",
+      "rect": {
+        "x": 676,
+        "y": 626,
+        "w": 76,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/boost_counter.png"
+    },
+    {
+      "id": "Label21",
+      "type": "label",
+      "rect": {
+        "x": 688,
+        "y": 633,
+        "w": 76,
+        "h": 29
+      },
+      "text": "1200",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 254, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Image22",
+      "type": "image",
+      "rect": {
+        "x": 101,
+        "y": 42,
+        "w": 154,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/nano_info.png"
+    },
+    {
+      "id": "Label23",
+      "type": "label",
+      "rect": {
+        "x": 121,
+        "y": 46,
+        "w": 100,
+        "h": 16
+      },
+      "text": "Buttercup",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image24",
+      "type": "image",
+      "rect": {
+        "x": 119,
+        "y": 61,
+        "w": 104,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Plate25",
+      "type": "sliced",
+      "rect": {
+        "x": 31,
+        "y": 132,
+        "w": 308,
+        "h": 91
+      },
+      "texture": "FFRGui/Main/mbubble.png",
+      "slice": [
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "Label26",
+      "type": "label",
+      "rect": {
+        "x": 45,
+        "y": 141,
+        "w": 280,
+        "h": 70
+      },
+      "text": "I am glad to see you made it out of Tech Sqaure. Please come speak to me right away. We must rebuild the time machine to get you back to the past.",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button27",
+      "type": "button",
+      "rect": {
+        "x": 188,
+        "y": 226,
+        "w": 23,
+        "h": 23
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close_normal.png",
+        "hover": "FFRGui/Main/close_normal.png",
+        "active": "FFRGui/Main/close_normal.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button28",
+      "type": "button",
+      "rect": {
+        "x": 955,
+        "y": 486,
+        "w": 38,
+        "h": 38
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/FirstUseIcon.png",
+        "hover": "FFRGui/Main/FirstUseIcon.png",
+        "active": "FFRGui/Main/FirstUseIcon.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"id":772,"name":"Mandroid M-80","comment":"You will require Mandark's genius if you want to rebuild Dexter's faulty time machine.","icon":{"type":4,"number":61,"custom":false},"spawns":1,"service":"","gives":1,"kind":"Mission giver","missions":[{"id":580,"name":"Meet Mandark","level":4,"typeName":"Mission","role":"gives"}],"stock":{"sells":[],"trades":[]}}

@@ -1,0 +1,122 @@
+.nan-host { min-height: 70vh; }
+.nan-editor { display: flex; flex-direction: column; height: calc(100vh - 130px); min-height: 520px; background: #05131a; border: 1px solid #1f4c5c; border-radius: 4px; overflow: hidden; color: #d8eef7; font: 13px/1.35 "Segoe UI", Tahoma, sans-serif; }
+.nan-editor.fs { position: fixed; inset: 0; z-index: 60; height: auto; border: 0; border-radius: 0; }
+
+.nan-top { display: flex; align-items: center; gap: 6px; padding: 5px 8px; background: #0b222b; border-bottom: 1px solid #1f4c5c; flex-wrap: wrap; }
+.nan-top .title { font-weight: bold; color: #9fe6ff; margin-right: 6px; white-space: nowrap; }
+.nan-top .status { color: #8fc8d8; font-size: 12px; margin-left: auto; white-space: nowrap; }
+
+.nan-btn { background: #12404d; color: #e9fbff; border: 1px solid #2a7a92; border-radius: 3px; padding: 3px 9px; cursor: pointer; font: inherit; font-size: 12px; }
+.nan-btn:hover { background: #1c6276; }
+.nan-btn.on { background: #2f8d4b; border-color: #5ad27b; }
+.nan-btn.small { padding: 1px 7px; font-size: 11px; }
+.nan-btn:disabled { opacity: 0.4; cursor: default; }
+
+.nan-input { background: #07181f; color: #e9fbff; border: 1px solid #2a7a92; border-radius: 3px; padding: 3px 6px; font: inherit; font-size: 12px; box-sizing: border-box; }
+select.nan-input { width: 100%; }
+
+.nan-body { flex: 1; display: flex; min-height: 0; }
+.nan-dock { width: 262px; background: #0b222b; border-right: 1px solid #1f4c5c; display: flex; flex-direction: column; min-height: 0; }
+.nan-dock.right { border-right: 0; border-left: 1px solid #1f4c5c; width: 300px; }
+
+.nan-search { padding: 5px 6px; border-bottom: 1px solid #1f4c5c; }
+.nan-search .nan-input { width: 100%; }
+.nan-listbar { display: flex; align-items: center; gap: 6px; padding: 4px 8px; font-size: 11px; color: #8fc8d8; border-bottom: 1px solid #1f4c5c; }
+
+.nan-scroll { flex: 1; overflow: auto; min-height: 0; }
+
+.nan-row { display: flex; align-items: center; gap: 7px; padding: 4px 8px; cursor: pointer; border-bottom: 1px solid #0f2d37; }
+.nan-row:hover { background: #12404d; }
+.nan-row.sel { background: #1c6276; }
+.nan-row .rowimg { width: 34px; height: 34px; object-fit: contain; background: #07181f; border: 1px solid #1f4c5c; border-radius: 3px; flex: none; }
+.nan-row .rowimg.off { opacity: 0.15; }
+.nan-row .meta { min-width: 0; display: flex; flex-direction: column; }
+.nan-row .meta b { font-weight: 600; font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.nan-row .meta span { font-size: 11px; color: #7fb6c8; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.nan-empty { padding: 14px 10px; font-size: 12px; color: #7fb6c8; }
+.nan-empty.err { color: #ff9c9c; }
+
+.nan-view { flex: 1; position: relative; min-width: 0; background: #07181f; }
+.nan-stage { position: absolute; inset: 0; }
+.ff-gl { display: block; width: 100%; height: 100%; }
+.nan-viewbar { position: absolute; left: 0; right: 0; top: 0; display: flex; gap: 4px; align-items: center; padding: 5px 7px; background: rgba(8, 30, 38, 0.82); border-bottom: 1px solid #1f4c5c; flex-wrap: wrap; }
+.nan-viewbar .spacer { flex: 1; }
+.nan-viewinfo { font-size: 11px; color: #8fc8d8; white-space: nowrap; }
+.nan-hint { position: absolute; left: 0; right: 0; bottom: 0; padding: 3px 8px; font-size: 11px; color: #6fa7ba; background: rgba(8, 30, 38, 0.72); }
+
+.nan-ihead { padding: 7px 9px; border-bottom: 1px solid #1f4c5c; }
+.nan-ihead b { display: block; color: #9fe6ff; font-size: 13px; word-break: break-word; }
+.nan-ihead span { font-size: 11px; color: #7fb6c8; word-break: break-all; }
+
+.nan-sec { border-bottom: 1px solid #0f2d37; }
+.nan-sec > summary { padding: 5px 9px; font-size: 11px; text-transform: uppercase; letter-spacing: 0.05em; color: #9fe6ff; cursor: pointer; background: #0d2933; }
+.nan-sec .secbody { padding: 6px 9px; }
+
+.nan-kv { width: 100%; border-collapse: collapse; font-size: 11px; }
+.nan-kv th { text-align: left; color: #7fb6c8; font-weight: normal; padding: 2px 6px 2px 0; vertical-align: top; white-space: nowrap; }
+.nan-kv td { padding: 2px 0; word-break: break-word; }
+.nan-kv.parts th { color: #9fe6ff; }
+.nan-kv.parts td { border-top: 1px solid #0f2d37; }
+.nan-kv .tag { font-size: 9px; background: #23604a; padding: 0 3px; border-radius: 2px; }
+
+.nan-note { font-size: 11px; color: #7fb6c8; margin: 6px 0 0; }
+
+.nan-clips { display: flex; flex-wrap: wrap; gap: 3px; }
+.nan-clips.spare .clip { background: #0d2933; border-color: #1f4c5c; color: #a9cede; }
+.nan-clips.spare .clip:hover { background: #12404d; color: #e9fbff; }
+.nan-clips.spare .clip.on { background: #2f8d4b; border-color: #5ad27b; color: #fff; }
+
+.nan-tune { border-top: 1px solid #0f2d37; padding: 4px 0; display: flex; flex-direction: column; }
+.nan-tune:first-child { border-top: 0; }
+.nan-tune b { font-size: 12px; color: #cdf3ff; }
+.nan-tune span { font-size: 10px; color: #7fb6c8; }
+
+.nan-matrow { display: flex; gap: 7px; align-items: center; padding: 4px 0; border-top: 1px solid #0f2d37; }
+.nan-matrow img, .nan-matrow .noimg { width: 34px; height: 34px; flex: none; background: #05131a; border: 1px solid #1f4c5c; border-radius: 3px; object-fit: contain; }
+.nan-matrow div { min-width: 0; display: flex; flex-direction: column; }
+.nan-matrow b { font-size: 11px; word-break: break-word; }
+.nan-matrow span { font-size: 10px; color: #7fb6c8; }
+.nan-matrow .nan-matpick { margin-top: 3px; display: flex; align-items: center; gap: 5px; min-width: 0; }
+.nan-matrow .nan-matpick > span { flex: none; color: #8fc8d8; }
+.nan-matrow select.matswap { flex: 1; min-width: 0; max-width: 100%; font-size: 10px; padding: 1px 2px; }
+.nan-matrow .matexp { margin-top: 3px; align-self: flex-start; font-size: 10px; padding: 1px 6px; }
+
+.nan-frow { display: flex; align-items: center; gap: 6px; margin: 3px 0; }
+.nan-frow.gap { margin-top: 8px; gap: 4px; flex-wrap: wrap; }
+
+.nan-toasts { position: fixed; right: 14px; bottom: 14px; z-index: 120; display: flex; flex-direction: column; gap: 6px; }
+.nan-toast { background: #0f3a48; border: 1px solid #2a7a92; color: #e9fbff; padding: 6px 11px; border-radius: 4px; font: 12px/1.35 "Segoe UI", Tahoma, sans-serif; max-width: 360px; box-shadow: 0 4px 18px rgba(0,0,0,0.5); }
+.nan-toast.err { background: #4a1a1a; border-color: #c24b4b; }
+
+/* sounds */
+.nan-check { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #cfeaf3; margin-bottom: 4px; }
+.nan-kv.sounds td:first-child { width: 28px; }
+.nan-kv.sounds th { font-weight: normal; word-break: break-all; }
+.nan-btn.sndplay { padding: 0 6px; line-height: 16px; }
+
+/* model / clip tools, dialogs */
+.nan-btn.danger { background: #4a1a1a; border-color: #8a3a3a; }
+.nan-btn.danger:hover { background: #6a2424; }
+.nan-frow { display: flex; align-items: center; flex-wrap: wrap; }
+.nan-frow.gap { gap: 6px; margin-top: 6px; }
+.nan-kv.clips th { font-weight: normal; }
+.nan-modal-back { position: fixed; inset: 0; background: rgba(0, 0, 0, 0.55); z-index: 1000; display: flex; align-items: center; justify-content: center; }
+.nan-modal { background: #0b2430; border: 1px solid #2a7a92; border-radius: 6px; padding: 14px 16px; width: min(560px, 92vw); max-height: 86vh; overflow: auto; color: #e9fbff; font-size: 12px; }
+.nan-modal-title { font-weight: bold; font-size: 14px; margin-bottom: 8px; }
+.nan-modal .nan-input { width: 100%; box-sizing: border-box; }
+.nan-modal .nan-matpick .nan-input { width: 120px; }
+.nan-modal-btns { justify-content: flex-end; margin-top: 12px; }
+.nan-clips.pick { flex-direction: column; align-items: flex-start; max-height: 50vh; overflow: auto; }
+.nan-storelist { display: flex; flex-direction: column; gap: 6px; }
+.nan-storerow { display: flex; flex-direction: column; gap: 2px; }
+.nan-storerow .nan-input { width: 100%; box-sizing: border-box; }
+
+/* sound timeline */
+.nan-timeline { position: relative; margin: 6px 0 2px; padding-bottom: 12px; }
+.nan-timeline input[type=range] { width: 100%; margin: 0; }
+.nan-marks { position: absolute; left: 6px; right: 6px; bottom: 0; height: 10px; }
+.nan-mark { position: absolute; bottom: 0; width: 8px; height: 10px; margin-left: -4px; background: #5ad27b; border-radius: 2px 2px 0 0; cursor: pointer; }
+.nan-mark:hover { background: #9dffb6; }
+.nan-clock { margin-left: auto; font-variant-numeric: tabular-nums; }
+.nan-kv.sounds input.bindtime { width: 62px; }

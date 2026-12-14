@@ -1,0 +1,1 @@
+{"id":2671,"name":"Numbuh Two","comment":"","icon":{"type":4,"number":87,"custom":false},"spawns":2,"service":"","gives":1,"kind":"Mission giver","missions":[{"id":1,"name":"Transmitter Critters","level":0,"typeName":"Mission","role":"gives"},{"id":1,"name":"Transmitter Critters","level":0,"typeName":"Mission","role":"ends"}],"stock":{"sells":[],"trades":[]}}

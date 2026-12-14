@@ -1,0 +1,1889 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "Settings",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Button1",
+      "type": "button",
+      "rect": {
+        "x": 324,
+        "y": 40,
+        "w": 184,
+        "h": 32
+      },
+      "text": "GAME UI",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/gameUI_tab.png",
+        "hover": "FFRGui/Main/gameUI_tab.png",
+        "active": "FFRGui/Main/gameUI_tab.png",
+        "fontSize": 12,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button2",
+      "type": "button",
+      "rect": {
+        "x": 549,
+        "y": 40,
+        "w": 185,
+        "h": 33
+      },
+      "text": "SOCIAL",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/social_tab.png",
+        "hover": "FFRGui/Main/social_tab.png",
+        "active": "FFRGui/Main/social_tab.png",
+        "fontSize": 12,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button3",
+      "type": "button",
+      "rect": {
+        "x": 782,
+        "y": 38,
+        "w": 192,
+        "h": 45
+      },
+      "text": "CONTROLS   ",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/controls_tab.png",
+        "hover": "FFRGui/Main/controls_tab.png",
+        "active": "FFRGui/Main/controls_tab.png",
+        "fontSize": 12,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate4",
+      "type": "sliced",
+      "rect": {
+        "x": 10,
+        "y": 69,
+        "w": 961,
+        "h": 540
+      },
+      "texture": "FFRGui/Main/set_back.png",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "Image5",
+      "type": "image",
+      "rect": {
+        "x": 29,
+        "y": 99,
+        "w": 441,
+        "h": 45
+      },
+      "texture": "FFRGui/Main/equipbar.png"
+    },
+    {
+      "id": "Image6",
+      "type": "image",
+      "rect": {
+        "x": 235,
+        "y": 143,
+        "w": 235,
+        "h": 446
+      },
+      "texture": "FFRGui/Main/setting_back4.png"
+    },
+    {
+      "id": "Image7",
+      "type": "image",
+      "rect": {
+        "x": 29,
+        "y": 129,
+        "w": 235,
+        "h": 460
+      },
+      "texture": "FFRGui/Main/setting_back4.png"
+    },
+    {
+      "id": "Image8",
+      "type": "image",
+      "rect": {
+        "x": 263,
+        "y": 126,
+        "w": 25,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_back5.png"
+    },
+    {
+      "id": "Plate9",
+      "type": "sliced",
+      "rect": {
+        "x": 39,
+        "y": 239,
+        "w": 234,
+        "h": 36
+      },
+      "texture": "FFRGui/Main/setting_back3.png",
+      "slice": [
+        6,
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Plate10",
+      "type": "sliced",
+      "rect": {
+        "x": 39,
+        "y": 260,
+        "w": 422,
+        "h": 319
+      },
+      "texture": "FFRGui/Main/setting_back2a.png",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "Label11",
+      "type": "label",
+      "rect": {
+        "x": 39,
+        "y": 107,
+        "w": 98,
+        "h": 50
+      },
+      "text": "GRAPHICS",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 0, 38)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label12",
+      "type": "label",
+      "rect": {
+        "x": 28,
+        "y": 144,
+        "w": 147,
+        "h": 50
+      },
+      "text": "SCREEN MODE:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label13",
+      "type": "label",
+      "rect": {
+        "x": 20,
+        "y": 179,
+        "w": 147,
+        "h": 50
+      },
+      "text": "DETAIL LEVEL:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label14",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 279,
+        "w": 147,
+        "h": 50
+      },
+      "text": "VISIBILITY:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label15",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 314,
+        "w": 147,
+        "h": 50
+      },
+      "text": "PARTICLE EFFECT DENSITY:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label16",
+      "type": "label",
+      "rect": {
+        "x": 216,
+        "y": 282,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Near",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image17",
+      "type": "image",
+      "rect": {
+        "x": 245,
+        "y": 281,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image18",
+      "type": "image",
+      "rect": {
+        "x": 322,
+        "y": 271,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label19",
+      "type": "label",
+      "rect": {
+        "x": 417,
+        "y": 283,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Far",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label20",
+      "type": "label",
+      "rect": {
+        "x": 216,
+        "y": 322,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image21",
+      "type": "image",
+      "rect": {
+        "x": 245,
+        "y": 321,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image22",
+      "type": "image",
+      "rect": {
+        "x": 348,
+        "y": 311,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label23",
+      "type": "label",
+      "rect": {
+        "x": 417,
+        "y": 323,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label24",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 359,
+        "w": 147,
+        "h": 50
+      },
+      "text": "TOON SHADING:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label25",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 389,
+        "w": 147,
+        "h": 50
+      },
+      "text": "GLOW:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label26",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 419,
+        "w": 147,
+        "h": 50
+      },
+      "text": "ANISOTROPIC FILTERING:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label27",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 459,
+        "w": 147,
+        "h": 50
+      },
+      "text": "SOFT VEGETATION:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label28",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 489,
+        "w": 147,
+        "h": 50
+      },
+      "text": "OBJECT FADING:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label29",
+      "type": "label",
+      "rect": {
+        "x": 49,
+        "y": 519,
+        "w": 147,
+        "h": 50
+      },
+      "text": "SHADOWS:",
+      "style": {
+        "size": 8,
+        "color": "rgb(176, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Image30",
+      "type": "image",
+      "rect": {
+        "x": 216,
+        "y": 356,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image31",
+      "type": "image",
+      "rect": {
+        "x": 275,
+        "y": 356,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label32",
+      "type": "label",
+      "rect": {
+        "x": 245,
+        "y": 365,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label33",
+      "type": "label",
+      "rect": {
+        "x": 304,
+        "y": 365,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image34",
+      "type": "image",
+      "rect": {
+        "x": 216,
+        "y": 389,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image35",
+      "type": "image",
+      "rect": {
+        "x": 275,
+        "y": 389,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label36",
+      "type": "label",
+      "rect": {
+        "x": 245,
+        "y": 398,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label37",
+      "type": "label",
+      "rect": {
+        "x": 304,
+        "y": 398,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image38",
+      "type": "image",
+      "rect": {
+        "x": 216,
+        "y": 424,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image39",
+      "type": "image",
+      "rect": {
+        "x": 275,
+        "y": 424,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label40",
+      "type": "label",
+      "rect": {
+        "x": 245,
+        "y": 433,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label41",
+      "type": "label",
+      "rect": {
+        "x": 304,
+        "y": 433,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image42",
+      "type": "image",
+      "rect": {
+        "x": 216,
+        "y": 456,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image43",
+      "type": "image",
+      "rect": {
+        "x": 275,
+        "y": 456,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label44",
+      "type": "label",
+      "rect": {
+        "x": 245,
+        "y": 465,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label45",
+      "type": "label",
+      "rect": {
+        "x": 304,
+        "y": 465,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image46",
+      "type": "image",
+      "rect": {
+        "x": 216,
+        "y": 487,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image47",
+      "type": "image",
+      "rect": {
+        "x": 275,
+        "y": 487,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label48",
+      "type": "label",
+      "rect": {
+        "x": 245,
+        "y": 496,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label49",
+      "type": "label",
+      "rect": {
+        "x": 304,
+        "y": 496,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label50",
+      "type": "label",
+      "rect": {
+        "x": 59,
+        "y": 249,
+        "w": 196,
+        "h": 50
+      },
+      "text": "CUSTOM DETAIL LEVEL",
+      "style": {
+        "size": 8,
+        "color": "rgb(0, 98, 164)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button51",
+      "type": "button",
+      "rect": {
+        "x": 289,
+        "y": 109,
+        "w": 176,
+        "h": 25
+      },
+      "text": "DEFAULT GRAPHICS",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image52",
+      "type": "image",
+      "rect": {
+        "x": 500,
+        "y": 99,
+        "w": 441,
+        "h": 45
+      },
+      "texture": "FFRGui/Main/equipbar.png"
+    },
+    {
+      "id": "Image53",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 143,
+        "w": 235,
+        "h": 446
+      },
+      "texture": "FFRGui/Main/setting_back4.png"
+    },
+    {
+      "id": "Image54",
+      "type": "image",
+      "rect": {
+        "x": 500,
+        "y": 129,
+        "w": 235,
+        "h": 460
+      },
+      "texture": "FFRGui/Main/setting_back4.png"
+    },
+    {
+      "id": "Image55",
+      "type": "image",
+      "rect": {
+        "x": 735,
+        "y": 126,
+        "w": 25,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_back5.png"
+    },
+    {
+      "id": "Plate56",
+      "type": "sliced",
+      "rect": {
+        "x": 510,
+        "y": 229,
+        "w": 205,
+        "h": 36
+      },
+      "texture": "FFRGui/Main/setting_back3.png",
+      "slice": [
+        6,
+        35,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Plate57",
+      "type": "sliced",
+      "rect": {
+        "x": 510,
+        "y": 250,
+        "w": 426,
+        "h": 329
+      },
+      "texture": "FFRGui/Main/setting_back2a.png",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "Label58",
+      "type": "label",
+      "rect": {
+        "x": 510,
+        "y": 107,
+        "w": 98,
+        "h": 50
+      },
+      "text": "SOUND",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 0, 38)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button59",
+      "type": "button",
+      "rect": {
+        "x": 608,
+        "y": 109,
+        "w": 142,
+        "h": 25
+      },
+      "text": "VOICE CHAT",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button60",
+      "type": "button",
+      "rect": {
+        "x": 678,
+        "y": 229,
+        "w": 147,
+        "h": 26
+      },
+      "text": "OTHER",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Label61",
+      "type": "label",
+      "rect": {
+        "x": 520,
+        "y": 159,
+        "w": 147,
+        "h": 50
+      },
+      "text": "MASTER VOLUME:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label62",
+      "type": "label",
+      "rect": {
+        "x": 529,
+        "y": 279,
+        "w": 147,
+        "h": 50
+      },
+      "text": "SOUND EFFECT VOLUME:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label63",
+      "type": "label",
+      "rect": {
+        "x": 529,
+        "y": 354,
+        "w": 147,
+        "h": 50
+      },
+      "text": "VOICE VOLUME:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label64",
+      "type": "label",
+      "rect": {
+        "x": 529,
+        "y": 429,
+        "w": 147,
+        "h": 50
+      },
+      "text": "AMBIENT VOLUME:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label65",
+      "type": "label",
+      "rect": {
+        "x": 529,
+        "y": 504,
+        "w": 147,
+        "h": 50
+      },
+      "text": "MUSIC VOLUME:",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label66",
+      "type": "label",
+      "rect": {
+        "x": 529,
+        "y": 239,
+        "w": 196,
+        "h": 50
+      },
+      "text": "CUSTOM VOLUME",
+      "style": {
+        "size": 8,
+        "color": "rgb(0, 98, 164)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button67",
+      "type": "button",
+      "rect": {
+        "x": 760,
+        "y": 109,
+        "w": 176,
+        "h": 25
+      },
+      "text": "DEFAULT SOUND",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image68",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 169,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image69",
+      "type": "image",
+      "rect": {
+        "x": 765,
+        "y": 169,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label70",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 178,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label71",
+      "type": "label",
+      "rect": {
+        "x": 794,
+        "y": 178,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image72",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 274,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image73",
+      "type": "image",
+      "rect": {
+        "x": 765,
+        "y": 274,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label74",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 283,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label75",
+      "type": "label",
+      "rect": {
+        "x": 794,
+        "y": 283,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image76",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 364,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image77",
+      "type": "image",
+      "rect": {
+        "x": 765,
+        "y": 364,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label78",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 373,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label79",
+      "type": "label",
+      "rect": {
+        "x": 794,
+        "y": 373,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image80",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 444,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image81",
+      "type": "image",
+      "rect": {
+        "x": 765,
+        "y": 444,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label82",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 453,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label83",
+      "type": "label",
+      "rect": {
+        "x": 794,
+        "y": 453,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image84",
+      "type": "image",
+      "rect": {
+        "x": 706,
+        "y": 514,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check2.png"
+    },
+    {
+      "id": "Image85",
+      "type": "image",
+      "rect": {
+        "x": 765,
+        "y": 514,
+        "w": 22,
+        "h": 21
+      },
+      "texture": "FFRGui/Main/set_check.png"
+    },
+    {
+      "id": "Label86",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 523,
+        "w": 22,
+        "h": 17
+      },
+      "text": "On",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label87",
+      "type": "label",
+      "rect": {
+        "x": 794,
+        "y": 523,
+        "w": 22,
+        "h": 17
+      },
+      "text": "Off",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label88",
+      "type": "label",
+      "rect": {
+        "x": 701,
+        "y": 202,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image89",
+      "type": "image",
+      "rect": {
+        "x": 728,
+        "y": 201,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image90",
+      "type": "image",
+      "rect": {
+        "x": 805,
+        "y": 191,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label91",
+      "type": "label",
+      "rect": {
+        "x": 902,
+        "y": 202,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label92",
+      "type": "label",
+      "rect": {
+        "x": 701,
+        "y": 307,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image93",
+      "type": "image",
+      "rect": {
+        "x": 728,
+        "y": 304,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image94",
+      "type": "image",
+      "rect": {
+        "x": 805,
+        "y": 294,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label95",
+      "type": "label",
+      "rect": {
+        "x": 902,
+        "y": 307,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label96",
+      "type": "label",
+      "rect": {
+        "x": 701,
+        "y": 397,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image97",
+      "type": "image",
+      "rect": {
+        "x": 728,
+        "y": 394,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image98",
+      "type": "image",
+      "rect": {
+        "x": 805,
+        "y": 384,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label99",
+      "type": "label",
+      "rect": {
+        "x": 902,
+        "y": 397,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label100",
+      "type": "label",
+      "rect": {
+        "x": 701,
+        "y": 477,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image101",
+      "type": "image",
+      "rect": {
+        "x": 728,
+        "y": 474,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image102",
+      "type": "image",
+      "rect": {
+        "x": 805,
+        "y": 464,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label103",
+      "type": "label",
+      "rect": {
+        "x": 902,
+        "y": 477,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label104",
+      "type": "label",
+      "rect": {
+        "x": 701,
+        "y": 547,
+        "w": 39,
+        "h": 26
+      },
+      "text": "Low",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image105",
+      "type": "image",
+      "rect": {
+        "x": 728,
+        "y": 544,
+        "w": 167,
+        "h": 16
+      },
+      "texture": "FFRGui/Main/setting_progressbar_img.png"
+    },
+    {
+      "id": "Image106",
+      "type": "image",
+      "rect": {
+        "x": 805,
+        "y": 534,
+        "w": 13,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/setting_progressbar.png"
+    },
+    {
+      "id": "Label107",
+      "type": "label",
+      "rect": {
+        "x": 902,
+        "y": 547,
+        "w": 39,
+        "h": 26
+      },
+      "text": "High",
+      "style": {
+        "size": 12,
+        "color": "rgb(30, 170, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button108",
+      "type": "button",
+      "rect": {
+        "x": 216,
+        "y": 161,
+        "w": 219,
+        "h": 21
+      },
+      "text": "Browser",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/pulldown1.png",
+        "hover": "FFRGui/Main/pulldown1.png",
+        "active": "FFRGui/Main/pulldown1.png",
+        "fontSize": 12,
+        "textColor": "rgb(0, 98, 164)",
+        "hoverTextColor": "rgb(0, 98, 164)",
+        "activeTextColor": "rgb(0, 98, 164)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button109",
+      "type": "button",
+      "rect": {
+        "x": 216,
+        "y": 194,
+        "w": 219,
+        "h": 21
+      },
+      "text": "Balanced",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/pulldown1.png",
+        "hover": "FFRGui/Main/pulldown1.png",
+        "active": "FFRGui/Main/pulldown1.png",
+        "fontSize": 12,
+        "textColor": "rgb(0, 98, 164)",
+        "hoverTextColor": "rgb(0, 98, 164)",
+        "activeTextColor": "rgb(0, 98, 164)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button110",
+      "type": "button",
+      "rect": {
+        "x": 216,
+        "y": 516,
+        "w": 219,
+        "h": 21
+      },
+      "text": "AllCharacters",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/pulldown1.png",
+        "hover": "FFRGui/Main/pulldown1.png",
+        "active": "FFRGui/Main/pulldown1.png",
+        "fontSize": 12,
+        "textColor": "rgb(0, 98, 164)",
+        "hoverTextColor": "rgb(0, 98, 164)",
+        "activeTextColor": "rgb(0, 98, 164)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image111",
+      "type": "image",
+      "rect": {
+        "x": 8,
+        "y": 36,
+        "w": 266,
+        "h": 49
+      },
+      "texture": "FFRGui/Main/graphics_tab_selected.png"
+    },
+    {
+      "id": "Label112",
+      "type": "label",
+      "rect": {
+        "x": 3,
+        "y": 26,
+        "w": 271,
+        "h": 59
+      },
+      "text": "   GRAPHICS & SOUND",
+      "style": {
+        "size": 12,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button113",
+      "type": "button",
+      "rect": {
+        "x": 968,
+        "y": 19,
+        "w": 29,
+        "h": 30
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close.png",
+        "hover": "FFRGui/Main/close.png",
+        "active": "FFRGui/Main/close.png",
+        "fontSize": 10,
+        "textColor": "rgb(0, 0, 0)",
+        "hoverTextColor": "rgb(0, 0, 0)",
+        "activeTextColor": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button114",
+      "type": "button",
+      "rect": {
+        "x": 490,
+        "y": 619,
+        "w": 176,
+        "h": 25
+      },
+      "text": "APPLY CHANGE",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button115",
+      "type": "button",
+      "rect": {
+        "x": 681,
+        "y": 619,
+        "w": 176,
+        "h": 25
+      },
+      "text": "SAVE AND EXIT",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate116",
+      "type": "sliced",
+      "rect": {
+        "x": 31,
+        "y": 132,
+        "w": 308,
+        "h": 91
+      },
+      "texture": "FFRGui/Main/mbubble.png",
+      "slice": [
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "Label117",
+      "type": "label",
+      "rect": {
+        "x": 45,
+        "y": 141,
+        "w": 280,
+        "h": 70
+      },
+      "text": "I am glad to see you made it out of Tech Sqaure. Please come speak to me right away. We must rebuild the time machine to get you back to the past.",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button118",
+      "type": "button",
+      "rect": {
+        "x": 188,
+        "y": 226,
+        "w": 23,
+        "h": 23
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close_normal.png",
+        "hover": "FFRGui/Main/close_normal.png",
+        "active": "FFRGui/Main/close_normal.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button119",
+      "type": "button",
+      "rect": {
+        "x": 955,
+        "y": 486,
+        "w": 38,
+        "h": 38
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/FirstUseIcon.png",
+        "hover": "FFRGui/Main/FirstUseIcon.png",
+        "active": "FFRGui/Main/FirstUseIcon.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

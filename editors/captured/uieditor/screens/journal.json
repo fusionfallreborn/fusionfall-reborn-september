@@ -1,0 +1,534 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "Mission Journal",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Plate1",
+      "type": "sliced",
+      "rect": {
+        "x": -18,
+        "y": 11,
+        "w": 1036,
+        "h": 654
+      },
+      "texture": "FFRGui/Main/NanoMachineBG2.png",
+      "slice": [
+        5,
+        5,
+        5,
+        5
+      ]
+    },
+    {
+      "id": "Label2",
+      "type": "label",
+      "rect": {
+        "x": -8,
+        "y": 16,
+        "w": 1026,
+        "h": 24
+      },
+      "text": "Mission Journal",
+      "style": {
+        "size": 12,
+        "color": "rgb(204, 204, 204)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate3",
+      "type": "sliced",
+      "rect": {
+        "x": -2,
+        "y": 41,
+        "w": 565,
+        "h": 612
+      },
+      "texture": "FFRGui/Main/leftbox.png",
+      "slice": [
+        10,
+        10,
+        10,
+        10
+      ]
+    },
+    {
+      "id": "Label4",
+      "type": "label",
+      "rect": {
+        "x": -2,
+        "y": 41,
+        "w": 565,
+        "h": 612
+      },
+      "text": "No mission selected",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 217, 230)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button5",
+      "type": "button",
+      "rect": {
+        "x": 662,
+        "y": 22,
+        "w": 156,
+        "h": 30
+      },
+      "text": "Completed",
+      "style": {
+        "slice": [
+          30,
+          30,
+          0,
+          15
+        ],
+        "normal": "FFRGui/Main/nanotab.png",
+        "hover": "FFRGui/Main/nanotab.png",
+        "active": "FFRGui/Main/nanotab.png",
+        "fontSize": 10,
+        "textColor": "rgb(0, 217, 230)",
+        "hoverTextColor": "rgb(0, 217, 230)",
+        "activeTextColor": "rgb(0, 217, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate6",
+      "type": "sliced",
+      "rect": {
+        "x": 579,
+        "y": 22,
+        "w": 382,
+        "h": 633
+      },
+      "texture": "FFRGui/Main/active_tab.png",
+      "slice": [
+        0,
+        0,
+        35,
+        35
+      ]
+    },
+    {
+      "id": "Label7",
+      "type": "label",
+      "rect": {
+        "x": 594,
+        "y": 25,
+        "w": 367,
+        "h": 40
+      },
+      "text": "Active",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label8",
+      "type": "label",
+      "rect": {
+        "x": 624,
+        "y": 67,
+        "w": 271,
+        "h": 24
+      },
+      "text": "NANO MISSION",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image9",
+      "type": "image",
+      "rect": {
+        "x": 595,
+        "y": 67,
+        "w": 24,
+        "h": 24
+      },
+      "texture": "FFRGui/Main/nrnanoicon.png"
+    },
+    {
+      "id": "Label10",
+      "type": "label",
+      "rect": {
+        "x": 880,
+        "y": 67,
+        "w": 100,
+        "h": 20
+      },
+      "text": "0/1",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate11",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 87,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Label12",
+      "type": "label",
+      "rect": {
+        "x": 624,
+        "y": 129,
+        "w": 271,
+        "h": 24
+      },
+      "text": "GUIDE MISSION",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image13",
+      "type": "image",
+      "rect": {
+        "x": 595,
+        "y": 129,
+        "w": 24,
+        "h": 24
+      },
+      "texture": "FFRGui/Main/nrcomicon.png"
+    },
+    {
+      "id": "Label14",
+      "type": "label",
+      "rect": {
+        "x": 880,
+        "y": 129,
+        "w": 100,
+        "h": 20
+      },
+      "text": "0/1",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate15",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 149,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Label16",
+      "type": "label",
+      "rect": {
+        "x": 624,
+        "y": 191,
+        "w": 271,
+        "h": 24
+      },
+      "text": "WORLD MISSIONS",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image17",
+      "type": "image",
+      "rect": {
+        "x": 595,
+        "y": 191,
+        "w": 24,
+        "h": 24
+      },
+      "texture": "FFRGui/Main/nrworldicon.png"
+    },
+    {
+      "id": "Label18",
+      "type": "label",
+      "rect": {
+        "x": 880,
+        "y": 191,
+        "w": 100,
+        "h": 20
+      },
+      "text": "0/4",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 77, 128)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate19",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 211,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Plate20",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 253,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Plate21",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 295,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Plate22",
+      "type": "sliced",
+      "rect": {
+        "x": 596,
+        "y": 337,
+        "w": 330,
+        "h": 27
+      },
+      "texture": "FFRGui/Main/mission_back.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Plate23",
+      "type": "sliced",
+      "rect": {
+        "x": 584,
+        "y": 54,
+        "w": 350,
+        "h": 578
+      },
+      "texture": "FFRGui/Main/Shadow.png",
+      "slice": [
+        0,
+        0,
+        30,
+        30
+      ]
+    },
+    {
+      "id": "Button24",
+      "type": "button",
+      "rect": {
+        "x": 978,
+        "y": 22,
+        "w": 32,
+        "h": 32
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close.png",
+        "hover": "FFRGui/Main/close.png",
+        "active": "FFRGui/Main/close.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button25",
+      "type": "button",
+      "rect": {
+        "x": 968,
+        "y": 619,
+        "w": 30,
+        "h": 30
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          8,
+          8,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate26",
+      "type": "sliced",
+      "rect": {
+        "x": 31,
+        "y": 132,
+        "w": 308,
+        "h": 91
+      },
+      "texture": "FFRGui/Main/mbubble.png",
+      "slice": [
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "Label27",
+      "type": "label",
+      "rect": {
+        "x": 45,
+        "y": 141,
+        "w": 280,
+        "h": 70
+      },
+      "text": "I am glad to see you made it out of Tech Sqaure. Please come speak to me right away. We must rebuild the time machine to get you back to the past.",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button28",
+      "type": "button",
+      "rect": {
+        "x": 188,
+        "y": 226,
+        "w": 23,
+        "h": 23
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close_normal.png",
+        "hover": "FFRGui/Main/close_normal.png",
+        "active": "FFRGui/Main/close_normal.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button29",
+      "type": "button",
+      "rect": {
+        "x": 955,
+        "y": 486,
+        "w": 38,
+        "h": 38
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/FirstUseIcon.png",
+        "hover": "FFRGui/Main/FirstUseIcon.png",
+        "active": "FFRGui/Main/FirstUseIcon.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

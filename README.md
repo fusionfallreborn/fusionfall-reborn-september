@@ -1,18 +1,21 @@
-# FusionFall Reborn: Offline Singleplayer, Launcher & OpenFusion Server Fork
+# FusionFall Reborn (September Pure WebGL2 Build): Offline Singleplayer, Content Editors & OpenFusion Server Fork
 
 <p align="center">
-  <strong>Download and play FusionFall Reborn offline on your own computer with zero setup and no website required.</strong><br>
-  Includes the standalone Windows desktop launcher, bundled C++17 OpenFusion server fork, localhost WebGL2 game client, all 393 original UnityWeb game bundles, Levels 1–36, 229 Monster Cards, and a built-in Save Data Inspector.
+  <strong>Dedicated pure WebGL2 / Three.js browser and offline build of FusionFall Reborn (September 2026 baseline, zero December WASM engine overhead).</strong><br>
+  Includes the standalone Windows desktop launcher, bundled C++17 OpenFusion server fork, pure WebGL2 / Three.js game client, all 393 original high-resolution UnityWeb game bundles, Levels 1-36, 229 Monster Cards, a Save Data Inspector, all <strong>5 recovered browser Content Editors</strong> (<code>editors/</code>), and the <strong>recovered Web, Staff Admin &amp; Wiki archive</strong> (<code>web-archive/</code>).
 </p>
 
 <p align="center">
   <a href="https://github.com/fusionfallreborn/fusionfall-reborn-september/releases/tag/v1.0.1">
-    <img src="https://img.shields.io/github/v/release/fusionfallreborn/fusionfall-reborn?label=Download%20Latest&style=for-the-badge&color=4cc71e" alt="Download FusionFall Reborn Latest Release">
+    <img src="https://img.shields.io/badge/Download-September%20WebGL2%20v1.0.1-4cc71e?style=for-the-badge" alt="Download FusionFall Reborn September WebGL2 Release">
   </a>
-  <img src="https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Linux%20Server-0f86cf?style=for-the-badge" alt="Platform Windows x64 and Linux">
-  <img src="https://img.shields.io/badge/Levels-1%E2%80%9336%20Unlocked-3de9ff?style=for-the-badge" alt="Levels 1 to 36">
+  <img src="https://img.shields.io/badge/Engine-Pure%20WebGL2%20%2B%20Three.js-0f86cf?style=for-the-badge" alt="Pure WebGL2 and Three.js Engine">
+  <img src="https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Browser%20%7C%20Linux%20Server-1b9aaa?style=for-the-badge" alt="Platform Windows x64 Browser and Linux">
+  <img src="https://img.shields.io/badge/Levels-1--36%20Unlocked-3de9ff?style=for-the-badge" alt="Levels 1 to 36">
   <img src="https://img.shields.io/badge/Code%20License-MIT-86e83f?style=for-the-badge" alt="MIT License">
 </p>
+
+> **WebGL2 vs. December WASM:** This repository is the dedicated **pure WebGL2 / Three.js September edition** (pure JS renderer, classic September UI, original high-resolution UnityWeb textures, easy browser-first modding). Looking for the **December C++20 WebAssembly SIMD128 build** with December Nanos, gauntlets, Player Stores, hourly events, achievements, titles, and GPU World HUD? See **[fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn)**.
 
 <p align="center">
   <img src="docs/screenshots/launcher-home.jpg" alt="FusionFall Reborn Singleplayer Launcher Home Screen" width="900">
@@ -56,7 +59,9 @@ This repository contains **only** the local game stack (**no public website file
 
 - **Desktop Launcher (`launcher/`):** Custom Electron shell inspired by the classic FusionFall launcher aesthetic (`Jefferies` & `ChaletBook` fonts, frameless dark-glass top bar, Computress sidebar, instant **Play in Window** or **Open in Browser**, live **Save Data Inspector** with WAL-safe backups, JSON export, and server log drawer).
 - **OpenFusion / OpenFusionFall Server Fork (`server/`):** Clean, standalone C++17 game server derived from [OpenFusion](https://github.com/OpenFusionProject/OpenFusion) with **Reborn** table data, SQLite WAL storage, bcrypt authentication, security hardening, and crash/exploit fixes.
-- **Localhost WebGL2 Game Client & Files (`game/`):** Clean September 2026 WebGL2 / Three.js client (`build 2026-09-01-px1`) with reproducible bug-fix patches (`tools/patches/clean-patches.json`), WASM LZMA bundle worker, modular runtime scripts (`game/runtime/`), and all **393 original UnityWeb `.unity3d` / `.resourceFile` bundles** (`527.41 MiB`).
+- **Localhost Pure WebGL2 Game Client & Files (`game/`):** Clean September 2026 WebGL2 / Three.js client (`build 2026-09-01-px1`) with reproducible bug-fix patches (`tools/patches/clean-patches.json`), WASM LZMA bundle worker, modular runtime scripts (`game/runtime/`), and all **393 original UnityWeb `.unity3d` / `.resourceFile` bundles** (`527.41 MiB`).
+- **5 Recovered Browser Content Editors & Local Studio (`editors/`):** All five recovered FusionFall Reborn content creation editors (**World & Map Overlay Editor**, **Models & Items Editor**, **Nano Editor**, **Effects Editor**, and **UI Layout Editor** with 11 screen templates) plus their `/shared/` 3D/FBX/gizmo toolkit and a loopback-only Python draft server (`editors/studio-server.py`).
+- **Recovered Web, Staff Admin & Wiki Archive (`web-archive/`):** All **119** compiled Nuxt 3 frontend bundles covering **61** routes (including **24 `/admin/*`** staff/GM/moderation/stalls/mail/chat/news dashboards and **37** public/wiki/community/profile/card screens), **1,341** captured Wiki JSON files, promotional video/artwork/fonts (`web-archive/assets/`), and the complete **228-call-site HTTP API contract audit** (`web-archive/contracts/CONTRACTS.md`).
 - **Loopback WebSocket Bridge (`gateway/`):** Zero-dependency Python 3 alternative to Electron if you want to run the server headlessly on Windows or Linux and connect from any WebGL2 browser on `127.0.0.1`.
 
 ### Key Gameplay Features
@@ -100,11 +105,11 @@ This repository contains **only** the local game stack (**no public website file
 ## Repository Structure
 
 ```text
-fusionfall-reborn/
+fusionfall-reborn-september/
 ├── launcher/        # Standalone Electron singleplayer launcher, Node WS gateway & Save Inspector
 │   └── assets/      # Classic FusionFall launcher backdrop, buttons, banner & local fonts
 ├── server/          # C++17 OpenFusion Reborn server fork (src/, tdata/, sql/, vendor/)
-├── game/            # Localhost WebGL2 game client & all 393 original UnityWeb bundles
+├── game/            # Pure WebGL2 / Three.js game client & all 393 original UnityWeb bundles
 │   ├── play/        # Minimal localhost game boot shell & patched reborn-client.js
 │   ├── bundles/     # 393 .unity3d / .resourceFile game archives (527.41 MiB) + manifests
 │   ├── client/      # Client JSON tables (fwyh8m/), sealed UI styles & pristine zqv4mt8.js
@@ -112,9 +117,11 @@ fusionfall-reborn/
 │   ├── runtime/     # 29 modular JS/CSS runtime helpers (HUD, mobile, cards, resume, audio)
 │   ├── maps/        # Map overlay definitions
 │   └── overlays/    # Item/NPC/Nano prop & texture overlays
+├── editors/         # 5 recovered Reborn content editors (map/model/nano/effect/UI), /shared/ 3D toolkit & loopback studio-server.py
+├── web-archive/     # 119 Nuxt 3 frontend bundles (61 routes / 24 /admin/* screens), 1,341 Wiki JSONs, promo media & API contracts
 ├── gateway/         # Zero-dependency Python 3 loopback WebSocket & HTTP server (optional)
 ├── config/          # Example loopback server & gateway configs
-├── scripts/         # Build & local startup scripts for Windows and Linux
+├── scripts/         # Build & local startup scripts for Windows and Linux (incl. start-admin-editors)
 ├── tools/           # Integrity check, hygiene scanner, protocol smoke test & bundle rebuilder
 └── docs/            # Detailed setup, build, save data, signing, protocol & troubleshooting docs
 ```
@@ -128,9 +135,9 @@ Full step-by-step instructions (including Linux, Zig `0.13.0`, MinGW, GCC/Clang,
 ### Quick Windows Source Build
 
 ```powershell
-# 1. Clone the repository
-git clone https://github.com/fusionfallreborn/fusionfall-reborn.git
-cd fusionfall-reborn
+# 1. Clone the September Pure WebGL2 repository
+git clone https://github.com/fusionfallreborn/fusionfall-reborn-september.git
+cd fusionfall-reborn-september
 
 # 2. Verify all game bundles, JSON tables, Monster Cards & patched client hash
 python -B tools/verify-integrity.py
@@ -144,8 +151,11 @@ cd launcher
 npm install
 npm start
 
-# 4b. Or run headless with Python 3 and open http://127.0.0.1:8080/play/ in your browser
+# 4b. Or run headless with Python 3 and open http://127.0.0.1:8080/play/ in any WebGL2 browser
 .\scripts\start-windows.ps1 -OpenBrowser
+
+# 4c. Launch the 5 recovered Content Editors locally at http://127.0.0.1:8788/
+powershell -ExecutionPolicy Bypass -File .\scripts\start-admin-editors.ps1
 ```
 
 ### Quick Linux Local Server Build

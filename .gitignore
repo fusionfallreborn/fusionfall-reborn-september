@@ -42,5 +42,7 @@ Thumbs.db
 
 launcher/node_modules/
 release/
+editors/.drafts/
+editors/state/
 *.zip
 SHA256SUMS*.txt

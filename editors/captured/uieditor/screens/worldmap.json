@@ -1,0 +1,538 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "World Map",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Plate1",
+      "type": "sliced",
+      "rect": {
+        "x": -18,
+        "y": 11,
+        "w": 1036,
+        "h": 654
+      },
+      "texture": "FFRGui/Main/map_back.png",
+      "slice": [
+        10,
+        10,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Button2",
+      "type": "button",
+      "rect": {
+        "x": 977,
+        "y": 24,
+        "w": 26,
+        "h": 26
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close.png",
+        "hover": "FFRGui/Main/close.png",
+        "active": "FFRGui/Main/close.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button3",
+      "type": "button",
+      "rect": {
+        "x": 977,
+        "y": 619,
+        "w": 30,
+        "h": 30
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/NanoMachineHelpButton.png",
+        "hover": "FFRGui/Main/NanoMachineHelpButton.png",
+        "active": "FFRGui/Main/NanoMachineHelpButton.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button4",
+      "type": "button",
+      "rect": {
+        "x": 460,
+        "y": 21,
+        "w": 40,
+        "h": 37
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button5",
+      "type": "button",
+      "rect": {
+        "x": 460,
+        "y": 611,
+        "w": 40,
+        "h": 37
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button6",
+      "type": "button",
+      "rect": {
+        "x": -1,
+        "y": 318,
+        "w": 37,
+        "h": 40
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button7",
+      "type": "button",
+      "rect": {
+        "x": 920,
+        "y": 318,
+        "w": 37,
+        "h": 40
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate8",
+      "type": "sliced",
+      "rect": {
+        "x": 17,
+        "y": 91,
+        "w": 8,
+        "h": 60
+      },
+      "texture": "FFRGui/Main/zoom_bar.png",
+      "slice": [
+        3,
+        3,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Button9",
+      "type": "button",
+      "rect": {
+        "x": 7,
+        "y": 131,
+        "w": 26,
+        "h": 26
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/zoom_out_n.png",
+        "hover": "FFRGui/Main/zoom_out_n.png",
+        "active": "FFRGui/Main/zoom_out_n.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image10",
+      "type": "image",
+      "rect": {
+        "x": 10,
+        "y": 121,
+        "w": 20,
+        "h": 7
+      },
+      "texture": "FFRGui/Main/zoom_select.png"
+    },
+    {
+      "id": "Button11",
+      "type": "button",
+      "rect": {
+        "x": 10,
+        "y": 111,
+        "w": 20,
+        "h": 7
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/zoom_n.png",
+        "hover": "FFRGui/Main/zoom_n.png",
+        "active": "FFRGui/Main/zoom_n.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button12",
+      "type": "button",
+      "rect": {
+        "x": 10,
+        "y": 101,
+        "w": 20,
+        "h": 7
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/zoom_n.png",
+        "hover": "FFRGui/Main/zoom_n.png",
+        "active": "FFRGui/Main/zoom_n.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button13",
+      "type": "button",
+      "rect": {
+        "x": 7,
+        "y": 71,
+        "w": 26,
+        "h": 26
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/zoom_in_n.png",
+        "hover": "FFRGui/Main/zoom_in_n.png",
+        "active": "FFRGui/Main/zoom_in_n.png",
+        "fontSize": 12,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button14",
+      "type": "button",
+      "rect": {
+        "x": 7,
+        "y": 29,
+        "w": 110,
+        "h": 18
+      },
+      "text": "MY VIEW",
+      "style": {
+        "slice": [
+          4,
+          4,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/view_but_off.png",
+        "hover": "FFRGui/Main/view_but_off.png",
+        "active": "FFRGui/Main/view_but_off.png",
+        "fontSize": 10,
+        "textColor": "rgb(0, 148, 148)",
+        "hoverTextColor": "rgb(0, 148, 148)",
+        "activeTextColor": "rgb(0, 148, 148)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Plate15",
+      "type": "sliced",
+      "rect": {
+        "x": 7,
+        "y": 49,
+        "w": 110,
+        "h": 18
+      },
+      "texture": "FFRGui/Main/view_but.png",
+      "slice": [
+        4,
+        4,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Label16",
+      "type": "label",
+      "rect": {
+        "x": 9,
+        "y": 51,
+        "w": 106,
+        "h": 14
+      },
+      "text": "WORLD VIEW",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label17",
+      "type": "label",
+      "rect": {
+        "x": 37,
+        "y": 627,
+        "w": 110,
+        "h": 20
+      },
+      "text": "current location:",
+      "style": {
+        "size": 6,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Plate18",
+      "type": "sliced",
+      "rect": {
+        "x": 152,
+        "y": 627,
+        "w": 270,
+        "h": 20
+      },
+      "texture": "FFRGui/Main/gray.png",
+      "slice": [
+        4,
+        4,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Label19",
+      "type": "label",
+      "rect": {
+        "x": 154,
+        "y": 633,
+        "w": 266,
+        "h": 16
+      },
+      "text": "Tech Square",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate20",
+      "type": "sliced",
+      "rect": {
+        "x": 31,
+        "y": 132,
+        "w": 308,
+        "h": 91
+      },
+      "texture": "FFRGui/Main/mbubble.png",
+      "slice": [
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "Label21",
+      "type": "label",
+      "rect": {
+        "x": 45,
+        "y": 141,
+        "w": 280,
+        "h": 70
+      },
+      "text": "I am glad to see you made it out of Tech Sqaure. Please come speak to me right away. We must rebuild the time machine to get you back to the past.",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button22",
+      "type": "button",
+      "rect": {
+        "x": 188,
+        "y": 226,
+        "w": 23,
+        "h": 23
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close_normal.png",
+        "hover": "FFRGui/Main/close_normal.png",
+        "active": "FFRGui/Main/close_normal.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button23",
+      "type": "button",
+      "rect": {
+        "x": 955,
+        "y": 486,
+        "w": 38,
+        "h": 38
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/FirstUseIcon.png",
+        "hover": "FFRGui/Main/FirstUseIcon.png",
+        "active": "FFRGui/Main/FirstUseIcon.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

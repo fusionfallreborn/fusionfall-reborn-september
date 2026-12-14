@@ -1,0 +1,542 @@
+[
+  {
+    "path": "mapeditor/main.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "bytes": 16165
+  },
+  {
+    "path": "effecteditor/main.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/main.js?v=",
+    "sha256": "9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "bytes": 29806
+  },
+  {
+    "path": "uieditor/main.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "bytes": 48683
+  },
+  {
+    "path": "nanoeditor/main.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/main.js?v=",
+    "sha256": "233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "bytes": 29362
+  },
+  {
+    "path": "modeleditor/main.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "bytes": 116520
+  },
+  {
+    "path": "mapeditor/core/core.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/core.js?v=",
+    "sha256": "86e139da31d3466364f3ec970f14a9e43d35b1bd2d20724d9d286adcc40cb04e",
+    "bytes": 24273
+  },
+  {
+    "path": "mapeditor/editor.css",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/editor.css?v=",
+    "sha256": "a4b33a1e56e4504bcd05cb032baff27ca157817064a5257a7c62b4391a668d01",
+    "bytes": 8381
+  },
+  {
+    "path": "mapeditor/env.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/env.js",
+    "sha256": "2daed2fccccf4cbc915d179f050e553ae0e157933e236a0b6fc0cd897a1c9a20",
+    "bytes": 2804
+  },
+  {
+    "path": "mapeditor/panels.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "bytes": 77747
+  },
+  {
+    "path": "effecteditor/editor.css",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/editor.css?v=",
+    "sha256": "20996bebe9d2cd9990105ed2e5e851b395ffb1affcc1ae1772ac212d3c778f02",
+    "bytes": 10495
+  },
+  {
+    "path": "effecteditor/env.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/env.js",
+    "sha256": "1883e9d913d5d423a21ca4bde64f6a678d7bd4eb86874ff1f0385adfa4210351",
+    "bytes": 3328
+  },
+  {
+    "path": "effecteditor/inspector.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/inspector.js",
+    "sha256": "666b206125c220b2696cce72c902d181c28275377ad4f3f1c895b136125a34da",
+    "bytes": 19210
+  },
+  {
+    "path": "effecteditor/presets.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/presets.js",
+    "sha256": "f1d75de97a32f542dfefd1be843fd0f820c3c1381142154b948e278e5972e03a",
+    "bytes": 2060
+  },
+  {
+    "path": "effecteditor/sources.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/sources.js",
+    "sha256": "0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "bytes": 6221
+  },
+  {
+    "path": "game/engine/p3wr9db.js",
+    "source": "https://ffreborn.fubby.xyz/game/engine/p3wr9db.js",
+    "sha256": "bbf2f810660a71d57cca205321e39ed132b7e33c6aba80d82dac26e6d15fc183",
+    "bytes": 1591079
+  },
+  {
+    "path": "shared/assetkey.js",
+    "source": "https://ffreborn.fubby.xyz/shared/assetkey.js",
+    "sha256": "58476365ed099b8f9c9afacb2cee8dfc1632a0a8942d826db9c04cc4b00d9f80",
+    "bytes": 733
+  },
+  {
+    "path": "shared/stage.js",
+    "source": "https://ffreborn.fubby.xyz/shared/stage.js",
+    "sha256": "e49e9afe41e2c6fabd8c79347bb425a45de3d871de7b4a454e1983ebd461a6d5",
+    "bytes": 46314
+  },
+  {
+    "path": "uieditor/assetpicker.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/assetpicker.js?v=",
+    "sha256": "2c37c1ee329d6a19fb9b30b29ce763a318470a141c349bed5aeeffe4c2c93a19",
+    "bytes": 4750
+  },
+  {
+    "path": "uieditor/editor.css",
+    "source": "https://ffreborn.fubby.xyz/uieditor/editor.css?v=",
+    "sha256": "3560071c7ac6c07af173dd6a5a4207319d220a7c33c0fba12bfb451841fa7668",
+    "bytes": 15429
+  },
+  {
+    "path": "uieditor/env.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/env.js",
+    "sha256": "b64acbdfecece766d27de5c94f9032e6a0501be9783c6153ae1c143c4c4cec98",
+    "bytes": 3131
+  },
+  {
+    "path": "uieditor/exporter.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/exporter.js?v=",
+    "sha256": "1816046e5621816c5d2c2fc7c8f1a84cdab38408d4ff1aaa9796f2977b39042a",
+    "bytes": 2339
+  },
+  {
+    "path": "uieditor/inspector.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/inspector.js?v=",
+    "sha256": "bf5025eca835a2e1b7159c222f4861a3c98e676ac7c280e8b435db4ab1886305",
+    "bytes": 27975
+  },
+  {
+    "path": "uieditor/itempicker.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/itempicker.js?v=",
+    "sha256": "304a5728ab4e1bcd824e49d75338f6586c904b2e0b29324f327db8d3d5510a1e",
+    "bytes": 5298
+  },
+  {
+    "path": "uieditor/screens/catalog.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/catalog.json?v=",
+    "sha256": "78305e1cf59f29535890407f0b77079d07662f184c081c7859613051a8a0ba17",
+    "bytes": 1678
+  },
+  {
+    "path": "uieditor/state.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/state.js?v=",
+    "sha256": "718b88bb5055600cd486e0ebd5e58ad56c1959ea4becb71499da5f9d09d68f0d",
+    "bytes": 8911
+  },
+  {
+    "path": "nanoeditor/editor.css",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/editor.css?v=",
+    "sha256": "f641b8030551ee7e474e7658355b1833046e0c79a31e62a8b7ad077ca3e5c14d",
+    "bytes": 8346
+  },
+  {
+    "path": "nanoeditor/env.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/env.js",
+    "sha256": "18880b114d21a5ddf2c95220faef5417cf33a6c5258551c9c77acbf86ff6dca0",
+    "bytes": 1986
+  },
+  {
+    "path": "nanoeditor/inspector.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/inspector.js",
+    "sha256": "62854f909f3018fb2acafd8738bb76d920f249023cc592d17e96395ead0ad88f",
+    "bytes": 25576
+  },
+  {
+    "path": "nanoeditor/retarget.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/retarget.js",
+    "sha256": "b91f86aa4fa56fccb77283d105eba0a638cb8c8e194cac89d6bd5711f765ea08",
+    "bytes": 17021
+  },
+  {
+    "path": "nanoeditor/rigdoc.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/rigdoc.js",
+    "sha256": "46b57b9f5dbd936fcfdd1b25a5dee088bf4ae3d85612e89925ffdb7219ae1013",
+    "bytes": 16370
+  },
+  {
+    "path": "nanoeditor/sources.js",
+    "source": "https://ffreborn.fubby.xyz/nanoeditor/sources.js",
+    "sha256": "e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "bytes": 17478
+  },
+  {
+    "path": "shared/dropfiles.js",
+    "source": "https://ffreborn.fubby.xyz/shared/dropfiles.js",
+    "sha256": "8e3dfad54dd5725b921052c46e9512fa5b8331172a60e7952158f506875ea5a3",
+    "bytes": 6443
+  },
+  {
+    "path": "shared/gameicons.js",
+    "source": "https://ffreborn.fubby.xyz/shared/gameicons.js",
+    "sha256": "7a6e67afda8a24f2722fc4e1e59ee67c51766cd0e209abc17586442d1f49c8b7",
+    "bytes": 6603
+  },
+  {
+    "path": "modeleditor/custom.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "bytes": 21420
+  },
+  {
+    "path": "modeleditor/editor.css",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/editor.css?v=",
+    "sha256": "14d443aae036b664d53f18d15b67ac8fb2914de7464e0bd3889169ba332ca31e",
+    "bytes": 18452
+  },
+  {
+    "path": "modeleditor/env.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/env.js",
+    "sha256": "72642191540e34cb5b4ada5de7a4700321a2b3a55b3ab3d7e45d03e01ce8528c",
+    "bytes": 6459
+  },
+  {
+    "path": "modeleditor/fbx.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/fbx.js",
+    "sha256": "5895f9b59958d270fa74b551154978bae7115408948f0d02874f339ba3e07c70",
+    "bytes": 17146
+  },
+  {
+    "path": "modeleditor/hairextract.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/hairextract.js",
+    "sha256": "d8198a682967947e91bb9a2b6ee530855704c324efc5e919e225b8cb4cb6e791",
+    "bytes": 26097
+  },
+  {
+    "path": "modeleditor/hairwin.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/hairwin.js",
+    "sha256": "f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "bytes": 38570
+  },
+  {
+    "path": "modeleditor/inspector.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/inspector.js",
+    "sha256": "ad3cfcc338faa25216b7316f12006dcc4ff709e589b4abe27b7fff99ad3d90d5",
+    "bytes": 93073
+  },
+  {
+    "path": "modeleditor/sources.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "bytes": 65153
+  },
+  {
+    "path": "modeleditor/thumbs.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/thumbs.js",
+    "sha256": "8478b8992a5f52bf17534a1d8c196e0d57e67234332a5a4cbce5c27eae6f3b9f",
+    "bytes": 2573
+  },
+  {
+    "path": "modeleditor/xdtplan.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/xdtplan.js",
+    "sha256": "9925d5dd12ca77fb361e70ff4188eb3d26bab745992d1a4b7bdce56d413100d1",
+    "bytes": 6947
+  },
+  {
+    "path": "mapeditor/core/collision.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/collision.js",
+    "sha256": "c15644ed248a99a27987b496cbc5b1e83c0dd75e7b84c8a14182076a465ab4df",
+    "bytes": 4846
+  },
+  {
+    "path": "mapeditor/core/custom.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/custom.js",
+    "sha256": "ee18d7e762dad84de351705523d29ae745279d3435fbf1d204f2c3a94936107b",
+    "bytes": 12597
+  },
+  {
+    "path": "mapeditor/core/doc.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/doc.js",
+    "sha256": "a133efa59a639e3379859d8f42e4af32919d3ab1b848079ef3660cf8f6a962d5",
+    "bytes": 6932
+  },
+  {
+    "path": "mapeditor/core/dongs.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/dongs.js",
+    "sha256": "4eb41ae4ea4338ad7af9fb5fe42b2150f5a9078b30acb72302c254abbc3a367f",
+    "bytes": 1652
+  },
+  {
+    "path": "mapeditor/core/gizmo.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/gizmo.js",
+    "sha256": "428ab80a16ef52d54239e9dc1aa642835fe439e8f8897fd49ec6beee3ff2fd05",
+    "bytes": 9781
+  },
+  {
+    "path": "mapeditor/core/npcs.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/npcs.js",
+    "sha256": "ff546b4cd532651aec1a497db4bd4b3087bc5da1d2d0ed13dad28138df5cf6b1",
+    "bytes": 9494
+  },
+  {
+    "path": "mapeditor/core/palette.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/palette.js",
+    "sha256": "99e9af52c95f91489360cc7dd0364b58500c8aebd8d0501de144ad4855c4b3f4",
+    "bytes": 6327
+  },
+  {
+    "path": "mapeditor/core/pick.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/pick.js",
+    "sha256": "678adad37a92aa2dd20ab768d7235b3500766abc4e30030207957944a4a86e60",
+    "bytes": 7269
+  },
+  {
+    "path": "mapeditor/core/terrain.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/terrain.js",
+    "sha256": "a8076c65c2e7aee89ad5d87c8836ac550b5941310b1494c976a8c1ecc65e03f7",
+    "bytes": 36555
+  },
+  {
+    "path": "mapeditor/core/thumbs.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/thumbs.js",
+    "sha256": "0dac177651f0b7de4e36934aaa1a89ac3ba67fb4afdc8e7de72d06bcbd308631",
+    "bytes": 8029
+  },
+  {
+    "path": "effecteditor/fields.js",
+    "source": "https://ffreborn.fubby.xyz/effecteditor/fields.js",
+    "sha256": "5a6e2f6ed88a25ac61d72175195ff5501f2417fee80c0abfe0fd16b373f1c8cf",
+    "bytes": 5428
+  },
+  {
+    "path": "game/engine/ukl0e/n6tsxq2.js",
+    "source": "https://ffreborn.fubby.xyz/game/engine/ukl0e/n6tsxq2.js",
+    "sha256": "cdc452836dba4b0450da522063f65d07fdf942a89ce298dd2d172a6d1eb146ef",
+    "bytes": 286602
+  },
+  {
+    "path": "shared/vendor/transformcontrols.js",
+    "source": "https://ffreborn.fubby.xyz/shared/vendor/transformcontrols.js?v=",
+    "sha256": "51fef08fe8b8c3c94ff393d9904dc70e58f9b3b0fe9c872841392bb432bcef96",
+    "bytes": 22646
+  },
+  {
+    "path": "shared/vendor/fbx.js",
+    "source": "https://ffreborn.fubby.xyz/shared/vendor/fbx.js?v=",
+    "sha256": "162dbadcb69627d97962257b834afe388ad14f7429fa32b016ff7cd71869753a",
+    "bytes": 50076
+  },
+  {
+    "path": "shared/fbxparts.js",
+    "source": "https://ffreborn.fubby.xyz/shared/fbxparts.js",
+    "sha256": "e78c8496e4aeabe506889cce6619a6ff6dea0b9712195b1ddbeea62d4794fc85",
+    "bytes": 8025
+  },
+  {
+    "path": "modeleditor/hairrig.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/hairrig.js",
+    "sha256": "9ae7a03df326037b62d9a1aa0692765e1542c5762ff2b7f1738fbb6e7ea1290d",
+    "bytes": 7560
+  },
+  {
+    "path": "modeleditor/hairweights.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/hairweights.js",
+    "sha256": "8e2b0a4d70e608d03a09decde590701c846758b0edcd14cde6f492f0be6dae1f",
+    "bytes": 8164
+  },
+  {
+    "path": "modeleditor/itempick.js",
+    "source": "https://ffreborn.fubby.xyz/modeleditor/itempick.js",
+    "sha256": "d3d75b0292888db6712376423a12f159feedaae3244c885ff77f9858f642f461",
+    "bytes": 6282
+  },
+  {
+    "path": "mapeditor/core/edit.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/edit.js",
+    "sha256": "54ec4d73089a0073b2446322a4b6ec4061fa08e4d907e829dc3c4e4902f095ae",
+    "bytes": 44692
+  },
+  {
+    "path": "mapeditor/core/env.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/env.js",
+    "sha256": "bacbbe342e9ae28d457e946903f7ae2633384e2f9d37191dd47b581f95af2a7d",
+    "bytes": 8162
+  },
+  {
+    "path": "mapeditor/core/fxboxes.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/fxboxes.js",
+    "sha256": "41d41c9fd03f5caa0fe1b5bcca526773075bdc8eb148e56c230d2be73198fe3b",
+    "bytes": 2174
+  },
+  {
+    "path": "mapeditor/core/regions.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/regions.js",
+    "sha256": "abfaedfe8513cb7eae2651c35f91ad77a7de2a341b7172375335096905a23e51",
+    "bytes": 7451
+  },
+  {
+    "path": "mapeditor/core/water.js",
+    "source": "https://ffreborn.fubby.xyz/mapeditor/core/water.js",
+    "sha256": "2fd5aff246088ae3060ccc2c902afcf072748b01678ddd8997895f4c38506aee",
+    "bytes": 12360
+  },
+  {
+    "path": "game/props_catalog.json",
+    "source": "https://ffreborn.fubby.xyz/game/props_catalog.json?v=5",
+    "sha256": "095eb23be7c9cab68582b8945ce9b07458e7a25f01a153c03eeb18fdead26de9",
+    "bytes": 146447
+  },
+  {
+    "path": "game/engine/uvdfj/guids.json",
+    "source": "https://ffreborn.fubby.xyz/game/engine/uvdfj/guids.json",
+    "sha256": "692807aad3e7f195875fd7fc4e8b5775e1301158e28d62fcec881f175b0dd9e6",
+    "bytes": 13637
+  },
+  {
+    "path": "game/engine/cmte6/shaders.json",
+    "source": "https://ffreborn.fubby.xyz/game/engine/cmte6/shaders.json",
+    "sha256": "b2b244ba82f90ea83c90aa4022c536d1f7ac180f46345cbd0a1a40d298476dd7",
+    "bytes": 9236
+  },
+  {
+    "path": "game/engine/dijgno6/mobmesh.json",
+    "source": "https://ffreborn.fubby.xyz/game/engine/dijgno6/mobmesh.json",
+    "sha256": "e32ad206c4b50ecd3ab4431254b3ed2da7217e82eb93a5fb7a8cbd50ef3dd323",
+    "bytes": 23498
+  },
+  {
+    "path": "game/engine/rtnahx/ChaletBook-Bold.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/ChaletBook-Bold.ttf",
+    "sha256": "1b51736d30f16b7d74ab7fe408f4a93edb163404887d8b5d7953d3ff9e40239c",
+    "bytes": 238992
+  },
+  {
+    "path": "game/engine/rtnahx/ChaletBook-Regular.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/ChaletBook-Regular.ttf",
+    "sha256": "989de4315c88865cc655d743948bda2d5548a961e1418997589066b37ecae808",
+    "bytes": 274408
+  },
+  {
+    "path": "game/engine/rtnahx/Jefferies.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/Jefferies.ttf",
+    "sha256": "681832cd4639eab9ecf14b0d57485ac8b3c1ef323596b8f0e71fbdb54326fcf9",
+    "bytes": 70572
+  },
+  {
+    "path": "game/engine/rtnahx/JefferiesPX10.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/JefferiesPX10.ttf",
+    "sha256": "c6a2ae86caa50c2b19e4a1ceab6b035b2ff997144084c6a1d2e97e7954917c3e",
+    "bytes": 121356
+  },
+  {
+    "path": "game/engine/rtnahx/JefferiesPX12.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/JefferiesPX12.ttf",
+    "sha256": "9837a08595e6bb788e5d500841f31e024a5e172f8302fd1b5a1374b22acf4d98",
+    "bytes": 147184
+  },
+  {
+    "path": "game/engine/rtnahx/JefferiesPX8.ttf",
+    "source": "https://ffreborn.fubby.xyz/game/engine/rtnahx/JefferiesPX8.ttf",
+    "sha256": "87513e634dc2ddfee1df8761cd3ef7426aecb14a3dc312f1b66b4698423a083b",
+    "bytes": 91400
+  },
+  {
+    "path": "game/engine/ukl0e/qz7v3m.js",
+    "source": "https://ffreborn.fubby.xyz/game/engine/ukl0e/qz7v3m.js",
+    "sha256": "167aac8399a6f47ab61991012d2ed0e47abcd8ca9aa4245dc50b772f399f6b65",
+    "bytes": 101714
+  },
+  {
+    "path": "game/engine/ukl0e/s8mxk2v.js",
+    "source": "https://ffreborn.fubby.xyz/game/engine/ukl0e/s8mxk2v.js",
+    "sha256": "27e9d9b68f8ec84accf42004fdec32b12bef3b4df6711035050818c5e402ff61",
+    "bytes": 4284
+  },
+  {
+    "path": "uieditor/canvas.html",
+    "source": "https://ffreborn.fubby.xyz/uieditor/canvas.html?v=&ff=/game/",
+    "sha256": "c0feb522a8dcbe82414617021865a4acab7d8c109869097c9abf15514d6a5b33",
+    "bytes": 3128
+  },
+  {
+    "path": "uieditor/screens/world-hud.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/world-hud.json?v=",
+    "sha256": "a7c2fa5783df708811f1c3b93db6c5bc6aa0d2d87699e2e7ba0c40ebbcc7d525",
+    "bytes": 8343
+  },
+  {
+    "path": "uieditor/screens/nanocom-menu.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/nanocom-menu.json?v=",
+    "sha256": "27c845b8832156fd960862b00f31eafe63d3f0577738c73f62eeb8d3b5df71e7",
+    "bytes": 17464
+  },
+  {
+    "path": "uieditor/screens/inventory.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/inventory.json?v=",
+    "sha256": "3d75afa92ea6d6e742fdda58cb2c83033b113dc2da1388a7f5918ce86118fa58",
+    "bytes": 55629
+  },
+  {
+    "path": "uieditor/screens/journal.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/journal.json?v=",
+    "sha256": "ff0267b6f5346acd93a369e2aaa2b0e0d57b0ebe9a882593e001fef8f145c751",
+    "bytes": 10079
+  },
+  {
+    "path": "uieditor/screens/item-collection.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/item-collection.json?v=",
+    "sha256": "4c109ddedb7e417519a390f4f55d8d33fad400ded33a7c0d5c37127dc403d62b",
+    "bytes": 9596
+  },
+  {
+    "path": "uieditor/screens/email.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/email.json?v=",
+    "sha256": "785051033ea4d37850d63c6273df819733ee5843614e8d6cb200cc48b16cdb19",
+    "bytes": 29177
+  },
+  {
+    "path": "uieditor/screens/worldmap.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/worldmap.json?v=",
+    "sha256": "60058b9db774e09004443140d638bdb3bef73d1289f640a810be90809ac1d05f",
+    "bytes": 11120
+  },
+  {
+    "path": "uieditor/screens/settings.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/settings.json?v=",
+    "sha256": "fa418eb4bd11591386bcd1df3f50fc8540bd023a4ab35c1711c7bb5c29f637d2",
+    "bytes": 36677
+  },
+  {
+    "path": "uieditor/screens/game-guide.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/game-guide.json?v=",
+    "sha256": "eb875058651a116071b45faaa2ddf3b13b28ca661b6dcbeb5f8af22cb3142f81",
+    "bytes": 33203
+  },
+  {
+    "path": "uieditor/screens/gmpanel.json",
+    "source": "https://ffreborn.fubby.xyz/uieditor/screens/gmpanel.json?v=",
+    "sha256": "6ea8378eede59041988a631e3a5f9e1e1815ec41ac903cbe11e45b2106cba904",
+    "bytes": 8311
+  },
+  {
+    "path": "uieditor/canvas.js",
+    "source": "https://ffreborn.fubby.xyz/uieditor/canvas.js?v=",
+    "sha256": "e6f23ce4696a8b3651417b4fdd9f72b1e065dbe7d748619c1b3da4665ddccb42",
+    "bytes": 52940
+  }
+]

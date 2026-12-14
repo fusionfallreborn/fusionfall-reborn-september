@@ -1,0 +1,69 @@
+<!doctype html>
+<!-- The UI editor's drawing surface. This page IS the game's UI environment:
+     it imports the HTML5 client's own ui/ modules from /game/client/ (same
+     origin) and renders layout documents through them, so the editor shows
+     exactly what the game will draw. It lives in an iframe because the game's
+     Stage anchors against window size -- the iframe's size is the "game
+     window", and resizing it exercises the anchors the way a real resize
+     does -- and because the client's stylesheets stay isolated from the
+     panel's. The parent talks to it directly (same origin) through the
+     __uiedBoot handle canvas.js exposes. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+  /* the little chrome of the surface itself; the game look comes from the
+     client's own per-screen sheets, which canvas.js links from the paths
+     endpoint */
+  html, body { margin: 0; width: 100%; height: 100%; overflow: hidden; }
+  body { background: #101418; }
+  body.bg-checker {
+    background: repeating-conic-gradient(#181d23 0% 25%, #10141a 0% 50%) 0 0 / 24px 24px;
+  }
+  #world { position: fixed; inset: 0; }
+
+  /* Edit mode: the widgets are artwork only -- the overlay owns the pointer.
+     (The live-layer-eats-clicks rule from the ported screens, applied in
+     reverse: here the overlay is MEANT to win.) */
+  body.uied-editing #world .ff-stage,
+  body.uied-editing #world .ff-stage * { pointer-events: none !important; }
+  body.uied-editing #world .ff-input { user-select: none; }
+
+  #overlay { position: fixed; inset: 0; pointer-events: none; }
+  body.uied-editing #overlay { pointer-events: auto; }
+  #overlay canvas { position: absolute; left: 0; top: 0; }
+
+  .uied-handle {
+    position: absolute; width: 8px; height: 8px; box-sizing: border-box;
+    background: #fff; border: 1px solid #1b73c4; border-radius: 1px;
+    margin: -4px 0 0 -4px; pointer-events: auto;
+  }
+  /* the move gizmo's grips (the arrows themselves are drawn on the overlay
+     canvas underneath) and the rotate grip */
+  .uied-axis { position: absolute; pointer-events: auto; }
+  .uied-axis-x { width: 62px; height: 14px; cursor: ew-resize; }
+  .uied-axis-y { width: 14px; height: 62px; cursor: ns-resize; }
+  .uied-rotate {
+    position: absolute; width: 12px; height: 12px; box-sizing: border-box;
+    border: 2px solid #4a9cff; border-radius: 50%; background: rgba(10,14,18,0.8);
+    cursor: grab; pointer-events: auto;
+  }
+  .uied-rotate:active { cursor: grabbing; }
+  .uied-readout {
+    position: absolute; padding: 2px 6px; background: rgba(10, 14, 18, 0.9);
+    color: #cfe6ff; font: 11px/1.4 Consolas, monospace; border: 1px solid #2b3947;
+    border-radius: 3px; pointer-events: none; white-space: nowrap; z-index: 10;
+  }
+</style>
+</head>
+<body>
+<div id="world"></div>
+<div id="overlay"><canvas id="overlay-canvas"></canvas></div>
+<script type="module">
+// carry the parent's cache stamp onto the module, so a deployed editor never
+// runs half old, half new
+const v = new URLSearchParams(location.search).get('v') || '0';
+import('./canvas.js?v=' + encodeURIComponent(v));
+</script>
+</body>
+</html>

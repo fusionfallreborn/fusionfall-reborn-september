@@ -1,0 +1,1458 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "Game Guide",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Label1",
+      "type": "label",
+      "rect": {
+        "x": 157,
+        "y": 535,
+        "w": 32,
+        "h": 13
+      },
+      "text": "50%",
+      "style": {
+        "size": 11,
+        "color": "rgb(207, 216, 230)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label2",
+      "type": "label",
+      "rect": {
+        "x": 157,
+        "y": 554,
+        "w": 32,
+        "h": 13
+      },
+      "text": "50%",
+      "style": {
+        "size": 11,
+        "color": "rgb(207, 216, 230)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label3",
+      "type": "label",
+      "rect": {
+        "x": 250,
+        "y": 626,
+        "w": 500,
+        "h": 38
+      },
+      "text": "WASD move · Q/E or arrows turn · Space jump · Tab weapon · F8 freecam · drag to look · wheel or +/- zoom · F3 debug · ESC character select",
+      "style": {
+        "size": 12,
+        "color": "rgb(147, 161, 184)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image4",
+      "type": "image",
+      "rect": {
+        "x": 943,
+        "y": 64,
+        "w": 18,
+        "h": 18
+      },
+      "texture": "FFRGui/Main/plus_but.png"
+    },
+    {
+      "id": "Image5",
+      "type": "image",
+      "rect": {
+        "x": 943,
+        "y": 88,
+        "w": 18,
+        "h": 18
+      },
+      "texture": "FFRGui/Main/minus_but.png"
+    },
+    {
+      "id": "Label6",
+      "type": "label",
+      "rect": {
+        "x": 866,
+        "y": 122,
+        "w": 104,
+        "h": 50
+      },
+      "text": "Tech Square",
+      "style": {
+        "size": 12,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label7",
+      "type": "label",
+      "rect": {
+        "x": 865,
+        "y": 121,
+        "w": 104,
+        "h": 50
+      },
+      "text": "Tech Square",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 254, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label8",
+      "type": "label",
+      "rect": {
+        "x": 60,
+        "y": 9,
+        "w": 190,
+        "h": 16
+      },
+      "text": "Test Hero",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label9",
+      "type": "label",
+      "rect": {
+        "x": 90,
+        "y": 32,
+        "w": 60,
+        "h": 16
+      },
+      "text": "12",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image10",
+      "type": "image",
+      "rect": {
+        "x": 58,
+        "y": 23,
+        "w": 140,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Plate11",
+      "type": "sliced",
+      "rect": {
+        "x": 0,
+        "y": 556,
+        "w": 280,
+        "h": 120
+      },
+      "texture": "FFRGui/Main/chat_back.png",
+      "slice": [
+        8,
+        8,
+        8,
+        8
+      ]
+    },
+    {
+      "id": "Label12",
+      "type": "label",
+      "rect": {
+        "x": 5,
+        "y": 556,
+        "w": 60,
+        "h": 25
+      },
+      "text": "ALL",
+      "style": {
+        "size": 10,
+        "color": "rgb(129, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label13",
+      "type": "label",
+      "rect": {
+        "x": 5,
+        "y": 616,
+        "w": 270,
+        "h": 30
+      },
+      "text": "[09:29] System: Offline mode: nothing you type leaves this browser.",
+      "style": {
+        "size": 12,
+        "color": "rgb(225, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image14",
+      "type": "image",
+      "rect": {
+        "x": 853,
+        "y": 571,
+        "w": 42,
+        "h": 6
+      },
+      "texture": "FFRGui/Main/nano_st_bar.png"
+    },
+    {
+      "id": "Image15",
+      "type": "image",
+      "rect": {
+        "x": 854,
+        "y": 572,
+        "w": 26,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Image16",
+      "type": "image",
+      "rect": {
+        "x": 930,
+        "y": 571,
+        "w": 42,
+        "h": 6
+      },
+      "texture": "FFRGui/Main/nano_st_bar.png"
+    },
+    {
+      "id": "Image17",
+      "type": "image",
+      "rect": {
+        "x": 931,
+        "y": 572,
+        "w": 6,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Image18",
+      "type": "image",
+      "rect": {
+        "x": 676,
+        "y": 591,
+        "w": 76,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/potion_counter.png"
+    },
+    {
+      "id": "Label19",
+      "type": "label",
+      "rect": {
+        "x": 688,
+        "y": 598,
+        "w": 76,
+        "h": 29
+      },
+      "text": "3300",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 254, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Image20",
+      "type": "image",
+      "rect": {
+        "x": 676,
+        "y": 626,
+        "w": 76,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/boost_counter.png"
+    },
+    {
+      "id": "Label21",
+      "type": "label",
+      "rect": {
+        "x": 688,
+        "y": 633,
+        "w": 76,
+        "h": 29
+      },
+      "text": "1200",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 254, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Image22",
+      "type": "image",
+      "rect": {
+        "x": 101,
+        "y": 42,
+        "w": 154,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/nano_info.png"
+    },
+    {
+      "id": "Label23",
+      "type": "label",
+      "rect": {
+        "x": 121,
+        "y": 46,
+        "w": 100,
+        "h": 16
+      },
+      "text": "Buttercup",
+      "style": {
+        "size": 12,
+        "color": "rgb(230, 230, 230)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image24",
+      "type": "image",
+      "rect": {
+        "x": 119,
+        "y": 61,
+        "w": 104,
+        "h": 4
+      },
+      "texture": "FFRGui/Main/HP_BAR.png"
+    },
+    {
+      "id": "Image25",
+      "type": "image",
+      "rect": {
+        "x": -18,
+        "y": 11,
+        "w": 1036,
+        "h": 654
+      },
+      "texture": "CharacterCreationAssets/HelpSmallBG.png"
+    },
+    {
+      "id": "Label26",
+      "type": "label",
+      "rect": {
+        "x": 0,
+        "y": 26,
+        "w": 150,
+        "h": 20
+      },
+      "text": "GAME GUIDE",
+      "style": {
+        "size": 12,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label27",
+      "type": "label",
+      "rect": {
+        "x": -10,
+        "y": 63,
+        "w": 90,
+        "h": 10
+      },
+      "text": "CHOOSE A TOPIC:",
+      "style": {
+        "size": 6,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button28",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 91,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  GETTING STARTED",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button29",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 112,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  ADVENTURING",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button30",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 133,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  CARE AND FEEDING OF NANOS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button31",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 154,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  OTHER PLAYERS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button32",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 175,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  GETTING AROUND",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button33",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 196,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  GEAR",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button34",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 217,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  CONTROLS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button35",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 238,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  FUSIONFALL SHOP",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button36",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 259,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  ENCHANTING",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button37",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 280,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  BREAKING ITEMS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button38",
+      "type": "button",
+      "rect": {
+        "x": -5,
+        "y": 301,
+        "w": 135,
+        "h": 16
+      },
+      "text": "  ITEM COLLECTION",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Label39",
+      "type": "label",
+      "rect": {
+        "x": 177,
+        "y": 66,
+        "w": 250,
+        "h": 17
+      },
+      "text": "  ADVENTURING",
+      "style": {
+        "size": 14,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Button40",
+      "type": "button",
+      "rect": {
+        "x": 182,
+        "y": 89,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  MISSIONS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button41",
+      "type": "button",
+      "rect": {
+        "x": 182,
+        "y": 110,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  BASIC COMBAT",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button42",
+      "type": "button",
+      "rect": {
+        "x": 182,
+        "y": 131,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  NANOS IN COMBAT",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button43",
+      "type": "button",
+      "rect": {
+        "x": 182,
+        "y": 152,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  COLLECTING STUFF",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button44",
+      "type": "button",
+      "rect": {
+        "x": 182,
+        "y": 173,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  INFECTED ZONES",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button45",
+      "type": "button",
+      "rect": {
+        "x": 448,
+        "y": 89,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  NANOCOM EFFICIENCY",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button46",
+      "type": "button",
+      "rect": {
+        "x": 448,
+        "y": 110,
+        "w": 256,
+        "h": 16
+      },
+      "text": "  DAILY & WEEKLY MISSIONS",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/HelpButtonNormal.png",
+        "hover": "FFRGui/Main/HelpButtonNormal.png",
+        "active": "FFRGui/Main/HelpButtonNormal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image47",
+      "type": "image",
+      "rect": {
+        "x": 182,
+        "y": 214,
+        "w": 790,
+        "h": 22
+      },
+      "texture": "FFRGui/Main/HelpTitle.png"
+    },
+    {
+      "id": "Label48",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 218,
+        "w": 790,
+        "h": 22
+      },
+      "text": "  MISSIONS",
+      "style": {
+        "size": 14,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label49",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 261,
+        "w": 790,
+        "h": 36
+      },
+      "text": "Once your character is equipped, you can start exploring the world and get on with your mission to defeat Planet Fusion. You should start out by getting a mission from Computress in Hero's Square. Other characters (like Numbuh 108) have missions that will help you learn more about the game and how to get better equipment.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label50",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 609,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Character with Mission for Player",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label51",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 646,
+        "w": 790,
+        "h": 24
+      },
+      "text": "Characters with missions for you will have an exclamation point (!) mission icon over their heads. When you find a character with a mission, walk up to them until the talk icon appears, then click on it.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label52",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 982,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Updates and New Missions",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label53",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1019,
+        "w": 790,
+        "h": 24
+      },
+      "text": "If the character has available missions for you, a list of the mission names will be displayed when you click on the talk icon. Likewise mission that can be updated with the character will also be listed. Just click on the one you are interested in.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label54",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1068,
+        "w": 790,
+        "h": 24
+      },
+      "text": "During a mission you might be asked to contact other characters. These characters will have a question mark (?) mission update icon over their heads.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label55",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1117,
+        "w": 790,
+        "h": 12
+      },
+      "text": "There are three types of missions available in the game:",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label56",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1154,
+        "w": 790,
+        "h": 36
+      },
+      "text": "* Guide Missions - Missions from your guide or guide contact.\n* Nano Missions - Missions that will earn you a new Nano.\n* World Missions - General adventuring missions available to all players.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label57",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1215,
+        "w": 790,
+        "h": 24
+      },
+      "text": "You only get Nano Missions when you collect enough Fusion Matter to get the next level. Once you get enough, you will be automatically assigned a new Nano Mission.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label58",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1264,
+        "w": 790,
+        "h": 24
+      },
+      "text": "Guide Missions are only granted by your chosen guide or his friends. You can not get Guide Missions from characters who are not associated with your guide.  ",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label59",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1313,
+        "w": 790,
+        "h": 12
+      },
+      "text": "World missions can be granted by any character, as long as you are the right level.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label60",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1357,
+        "w": 790,
+        "h": 17
+      },
+      "text": "  MISSION JOURNAL",
+      "style": {
+        "size": 14,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label61",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1395,
+        "w": 790,
+        "h": 24
+      },
+      "text": "Once you choose a mission by clicking on it, the Mission Journal will pop up. It will give a mission summary and show you what the reward will be if you successfully complete the mission.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label62",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1731,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Mission Journal",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label63",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1768,
+        "w": 790,
+        "h": 24
+      },
+      "text": "Each mission is broken down into tasks that have to be performed in sequence. Once you accept a mission, your current task is displayed in the Mission Journal.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label64",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1817,
+        "w": 790,
+        "h": 24
+      },
+      "text": "You can open your Mission Journal at any time by either pressing the \"J\" key or pressing the \"ENTER\" key and selecting \"Mission\" from the main menu.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label65",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1866,
+        "w": 790,
+        "h": 12
+      },
+      "text": "For detailed information about any of the missions in your journal, click on the mission and the details will pop up on the left side of the screen.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label66",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 1903,
+        "w": 790,
+        "h": 36
+      },
+      "text": "Click on the check box to the right of the mission name to make it your current mission, or click on the mission and then click \"Make Current Mission\". Your current mission displays a waypoint (red arrow) to the location of the next task on your Mini-Map to help you navigate. The current objective for the mission will appear under the Mini-Map.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label67",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 2251,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Mini-Map and Current Task",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label68",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 2288,
+        "w": 790,
+        "h": 24
+      },
+      "text": "The red waypoint arrow always points directly towards your target objective, but you might have to move around buildings, monsters and mountains to get to the final location. Always check the map to find your best route",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label69",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 2624,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Waypoint Above You",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label70",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 2661,
+        "w": 790,
+        "h": 24
+      },
+      "text": "Once you get close to your target the waypoint arrow will change to a red circle. If there is a \"+\"  (plus) sign in the circle, then your target is above you. If there is a \"-\" (minus) sign in the circle, then your target is below you.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label71",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 2997,
+        "w": 790,
+        "h": 12
+      },
+      "text": "Final Destination",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label72",
+      "type": "label",
+      "rect": {
+        "x": 182,
+        "y": 3034,
+        "w": 790,
+        "h": 12
+      },
+      "text": "When you get in sight of your destination you will see it surrounded by glowing energy rings.",
+      "style": {
+        "size": 12,
+        "color": "rgb(15, 44, 77)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Plate73",
+      "type": "sliced",
+      "rect": {
+        "x": 975,
+        "y": 223,
+        "w": 17,
+        "h": 356
+      },
+      "texture": "FFRGui/Main/scroll_bar.png",
+      "slice": [
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Image74",
+      "type": "image",
+      "rect": {
+        "x": 975,
+        "y": 211,
+        "w": 16,
+        "h": 12
+      },
+      "texture": "FFRGui/Main/scroll_up.png"
+    },
+    {
+      "id": "Image75",
+      "type": "image",
+      "rect": {
+        "x": 975,
+        "y": 579,
+        "w": 16,
+        "h": 12
+      },
+      "texture": "FFRGui/Main/scroll_dn.png"
+    },
+    {
+      "id": "Plate76",
+      "type": "sliced",
+      "rect": {
+        "x": 977,
+        "y": 225,
+        "w": 11,
+        "h": 54
+      },
+      "texture": "FFRGui/Main/scroll_Thumb.png",
+      "slice": [
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Button77",
+      "type": "button",
+      "rect": {
+        "x": 962,
+        "y": 23,
+        "w": 30,
+        "h": 30
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close.png",
+        "hover": "FFRGui/Main/close.png",
+        "active": "FFRGui/Main/close.png",
+        "fontSize": 12,
+        "textColor": "rgb(0, 0, 0)",
+        "hoverTextColor": "rgb(0, 0, 0)",
+        "activeTextColor": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button78",
+      "type": "button",
+      "rect": {
+        "x": 174,
+        "y": 618,
+        "w": 187,
+        "h": 27
+      },
+      "text": "< PREVIOUS SECTION",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button79",
+      "type": "button",
+      "rect": {
+        "x": 797,
+        "y": 618,
+        "w": 187,
+        "h": 27
+      },
+      "text": "NEXT SECTION >",
+      "style": {
+        "slice": [
+          5,
+          5,
+          5,
+          5
+        ],
+        "normal": "FFRGui/Main/ff-button-normal.png",
+        "hover": "FFRGui/Main/ff-button-normal.png",
+        "active": "FFRGui/Main/ff-button-normal.png",
+        "fontSize": 10,
+        "textColor": "rgb(204, 255, 255)",
+        "hoverTextColor": "rgb(204, 255, 255)",
+        "activeTextColor": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

@@ -1,0 +1,1545 @@
+{
+  "format": "ff-ui-layout",
+  "version": 1,
+  "name": "E-Mail",
+  "board": {
+    "x": 0,
+    "y": 0,
+    "w": 1000,
+    "h": 676
+  },
+  "anchor": "TopLeft",
+  "elements": [
+    {
+      "id": "Image1",
+      "type": "image",
+      "rect": {
+        "x": -460,
+        "y": -382,
+        "w": 1920,
+        "h": 1440
+      },
+      "texture": "TutorialAssets/panelback.png"
+    },
+    {
+      "id": "Plate2",
+      "type": "sliced",
+      "rect": {
+        "x": -18,
+        "y": 12,
+        "w": 585,
+        "h": 653
+      },
+      "texture": "FFRGui/Main/emailback.png",
+      "slice": [
+        5,
+        5,
+        0,
+        0
+      ]
+    },
+    {
+      "id": "Plate3",
+      "type": "sliced",
+      "rect": {
+        "x": 585,
+        "y": 19,
+        "w": 380,
+        "h": 632
+      },
+      "texture": "FFRGui/Main/itemslotback.png",
+      "slice": [
+        136,
+        10,
+        33,
+        77
+      ]
+    },
+    {
+      "id": "Image4",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 55,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image5",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 55,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/wpnicon_18.png"
+    },
+    {
+      "id": "Image6",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 55,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image7",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 55,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/wpnicon_178.png"
+    },
+    {
+      "id": "Image8",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 55,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image9",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 55,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/cosicon_293.png"
+    },
+    {
+      "id": "Image10",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 55,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image11",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 55,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/cosicon_485.png"
+    },
+    {
+      "id": "Image12",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 55,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image13",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 55,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/cosicon_39.png"
+    },
+    {
+      "id": "Image14",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 124,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/reditembox.png"
+    },
+    {
+      "id": "Image15",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 124,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/cosicon_738.png"
+    },
+    {
+      "id": "Image16",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 124,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/SlotRarity/Rarity_normal.png"
+    },
+    {
+      "id": "Image17",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 124,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/generalitemicon_13.png"
+    },
+    {
+      "id": "Label18",
+      "type": "label",
+      "rect": {
+        "x": 666,
+        "y": 130,
+        "w": 67,
+        "h": 67
+      },
+      "text": "12",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label19",
+      "type": "label",
+      "rect": {
+        "x": 665,
+        "y": 129,
+        "w": 67,
+        "h": 67
+      },
+      "text": "12",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image20",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 124,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/SlotRarity/Rarity_normal.png"
+    },
+    {
+      "id": "Image21",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 124,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/generalitemicon_11.png"
+    },
+    {
+      "id": "Label22",
+      "type": "label",
+      "rect": {
+        "x": 735,
+        "y": 130,
+        "w": 67,
+        "h": 67
+      },
+      "text": "3",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label23",
+      "type": "label",
+      "rect": {
+        "x": 734,
+        "y": 129,
+        "w": 67,
+        "h": 67
+      },
+      "text": "3",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image24",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 124,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image25",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 124,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/SlotRarity/Rarity_normal.png"
+    },
+    {
+      "id": "Image26",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 124,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/generalitemicon_00.png"
+    },
+    {
+      "id": "Label27",
+      "type": "label",
+      "rect": {
+        "x": 873,
+        "y": 130,
+        "w": 67,
+        "h": 67
+      },
+      "text": "4",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Label28",
+      "type": "label",
+      "rect": {
+        "x": 872,
+        "y": 129,
+        "w": 67,
+        "h": 67
+      },
+      "text": "4",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image29",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 193,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/SlotRarity/Rarity_normal.png"
+    },
+    {
+      "id": "Image30",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 193,
+        "w": 64,
+        "h": 64
+      },
+      "texture": "Icons/vehicle_06.png"
+    },
+    {
+      "id": "Image31",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 193,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image32",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 193,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/SlotRarity/Rarity_normal.png"
+    },
+    {
+      "id": "Label33",
+      "type": "label",
+      "rect": {
+        "x": 734,
+        "y": 198,
+        "w": 67,
+        "h": 67
+      },
+      "text": "Quest 5",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleLeft"
+      }
+    },
+    {
+      "id": "Image34",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 193,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image35",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 193,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image36",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 262,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image37",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 262,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image38",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 262,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image39",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 262,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image40",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 262,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image41",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 331,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image42",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 331,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image43",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 331,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image44",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 331,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image45",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 331,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image46",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 400,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image47",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 400,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image48",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 400,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image49",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 400,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image50",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 400,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image51",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 469,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image52",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 469,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image53",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 469,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image54",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 469,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image55",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 469,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image56",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 538,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image57",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 538,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image58",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 538,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image59",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 538,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image60",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 538,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image61",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 607,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image62",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 607,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image63",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 607,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image64",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 607,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image65",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 607,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image66",
+      "type": "image",
+      "rect": {
+        "x": 591,
+        "y": 676,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image67",
+      "type": "image",
+      "rect": {
+        "x": 660,
+        "y": 676,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image68",
+      "type": "image",
+      "rect": {
+        "x": 729,
+        "y": 676,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image69",
+      "type": "image",
+      "rect": {
+        "x": 798,
+        "y": 676,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Image70",
+      "type": "image",
+      "rect": {
+        "x": 867,
+        "y": 676,
+        "w": 67,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/slotboxempty.png"
+    },
+    {
+      "id": "Plate71",
+      "type": "sliced",
+      "rect": {
+        "x": 940,
+        "y": 67,
+        "w": 18,
+        "h": 476
+      },
+      "texture": "FFRGui/Main/scroll_bar.png",
+      "slice": [
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Image72",
+      "type": "image",
+      "rect": {
+        "x": 940,
+        "y": 55,
+        "w": 17,
+        "h": 12
+      },
+      "texture": "FFRGui/Main/scroll_up.png"
+    },
+    {
+      "id": "Image73",
+      "type": "image",
+      "rect": {
+        "x": 940,
+        "y": 543,
+        "w": 17,
+        "h": 12
+      },
+      "texture": "FFRGui/Main/scroll_dn.png"
+    },
+    {
+      "id": "Plate74",
+      "type": "sliced",
+      "rect": {
+        "x": 942,
+        "y": 69,
+        "w": 13,
+        "h": 344
+      },
+      "texture": "FFRGui/Main/scroll_Thumb.png",
+      "slice": [
+        2,
+        2,
+        4,
+        4
+      ]
+    },
+    {
+      "id": "Plate75",
+      "type": "sliced",
+      "rect": {
+        "x": 588,
+        "y": 52,
+        "w": 350,
+        "h": 503
+      },
+      "texture": "FFRGui/Main/Shadow.png",
+      "slice": [
+        0,
+        0,
+        32,
+        32
+      ]
+    },
+    {
+      "id": "Image76",
+      "type": "image",
+      "rect": {
+        "x": 605,
+        "y": 599,
+        "w": 149,
+        "h": 32
+      },
+      "texture": "FFRGui/Main/Taros.png"
+    },
+    {
+      "id": "Label77",
+      "type": "label",
+      "rect": {
+        "x": 607,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "0",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label78",
+      "type": "label",
+      "rect": {
+        "x": 619,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "0",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label79",
+      "type": "label",
+      "rect": {
+        "x": 631,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "0",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label80",
+      "type": "label",
+      "rect": {
+        "x": 643,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "1",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label81",
+      "type": "label",
+      "rect": {
+        "x": 655,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "2",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label82",
+      "type": "label",
+      "rect": {
+        "x": 667,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "8",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label83",
+      "type": "label",
+      "rect": {
+        "x": 679,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "4",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label84",
+      "type": "label",
+      "rect": {
+        "x": 691,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "5",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Label85",
+      "type": "label",
+      "rect": {
+        "x": 703,
+        "y": 603,
+        "w": 12,
+        "h": 20
+      },
+      "text": "0",
+      "style": {
+        "size": 10,
+        "color": "rgb(203, 255, 255)",
+        "anchor": "MiddleRight"
+      }
+    },
+    {
+      "id": "Image86",
+      "type": "image",
+      "rect": {
+        "x": 755,
+        "y": 580,
+        "w": 203,
+        "h": 67
+      },
+      "texture": "FFRGui/Main/dexlabsbut.png"
+    },
+    {
+      "id": "Button87",
+      "type": "button",
+      "rect": {
+        "x": 985,
+        "y": 24,
+        "w": 30,
+        "h": 30
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close.png",
+        "hover": "FFRGui/Main/close.png",
+        "active": "FFRGui/Main/close.png",
+        "fontSize": 10,
+        "textColor": "rgba(0, 0, 0, 0)",
+        "hoverTextColor": "rgba(0, 0, 0, 0)",
+        "activeTextColor": "rgba(0, 0, 0, 0)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button88",
+      "type": "button",
+      "rect": {
+        "x": 975,
+        "y": 574,
+        "w": 32,
+        "h": 32
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/trash.png",
+        "hover": "FFRGui/Main/trash.png",
+        "active": "FFRGui/Main/trash.png",
+        "fontSize": 10,
+        "textColor": "rgba(0, 0, 0, 0)",
+        "hoverTextColor": "rgba(0, 0, 0, 0)",
+        "activeTextColor": "rgba(0, 0, 0, 0)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button89",
+      "type": "button",
+      "rect": {
+        "x": 975,
+        "y": 609,
+        "w": 32,
+        "h": 32
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/NanoMachineHelpButton.png",
+        "hover": "FFRGui/Main/NanoMachineHelpButton.png",
+        "active": "FFRGui/Main/NanoMachineHelpButton.png",
+        "fontSize": 10,
+        "textColor": "rgba(0, 0, 0, 0)",
+        "hoverTextColor": "rgba(0, 0, 0, 0)",
+        "activeTextColor": "rgba(0, 0, 0, 0)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button90",
+      "type": "button",
+      "rect": {
+        "x": 390,
+        "y": 19,
+        "w": 160,
+        "h": 25
+      },
+      "text": "SEND MAIL",
+      "style": {
+        "slice": [
+          5,
+          5,
+          6,
+          4
+        ],
+        "normal": "FFRGui/Main/generalbtn_1.png",
+        "hover": "FFRGui/Main/generalbtn_1.png",
+        "active": "FFRGui/Main/generalbtn_1.png",
+        "fontSize": 10,
+        "textColor": "rgb(230, 230, 230)",
+        "hoverTextColor": "rgb(230, 230, 230)",
+        "activeTextColor": "rgb(230, 230, 230)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Image91",
+      "type": "image",
+      "rect": {
+        "x": 152,
+        "y": 37,
+        "w": 209,
+        "h": 29
+      },
+      "texture": "FFRGui/Main/emailuserbut.png"
+    },
+    {
+      "id": "Image92",
+      "type": "image",
+      "rect": {
+        "x": 6,
+        "y": 37,
+        "w": 561,
+        "h": 229
+      },
+      "texture": "FFRGui/Main/comemaillist.png"
+    },
+    {
+      "id": "Button93",
+      "type": "button",
+      "rect": {
+        "x": 19,
+        "y": 42,
+        "w": 130,
+        "h": 15
+      },
+      "text": "GUIDE EMAIL",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 10,
+        "textColor": "rgb(203, 255, 255)",
+        "hoverTextColor": "rgb(203, 255, 255)",
+        "activeTextColor": "rgb(203, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button94",
+      "type": "button",
+      "rect": {
+        "x": 186,
+        "y": 42,
+        "w": 135,
+        "h": 15
+      },
+      "text": "PLAYER EMAIL",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "",
+        "hover": "",
+        "active": "",
+        "fontSize": 10,
+        "textColor": "rgb(203, 255, 255)",
+        "hoverTextColor": "rgb(203, 255, 255)",
+        "activeTextColor": "rgb(203, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Label95",
+      "type": "label",
+      "rect": {
+        "x": 7,
+        "y": 76,
+        "w": 203,
+        "h": 17
+      },
+      "text": "FROM",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label96",
+      "type": "label",
+      "rect": {
+        "x": 210,
+        "y": 76,
+        "w": 219,
+        "h": 17
+      },
+      "text": "SUBJECT",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label97",
+      "type": "label",
+      "rect": {
+        "x": 427,
+        "y": 76,
+        "w": 100,
+        "h": 17
+      },
+      "text": "DAY",
+      "style": {
+        "size": 10,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Image98",
+      "type": "image",
+      "rect": {
+        "x": 536,
+        "y": 77,
+        "w": 19,
+        "h": 13
+      },
+      "texture": "FFRGui/Main/clip.png"
+    },
+    {
+      "id": "Label99",
+      "type": "label",
+      "rect": {
+        "x": 6,
+        "y": 146,
+        "w": 560,
+        "h": 64
+      },
+      "text": "There are no messages in this folder.",
+      "style": {
+        "size": 12,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button100",
+      "type": "button",
+      "rect": {
+        "x": 7,
+        "y": 239,
+        "w": 120,
+        "h": 26
+      },
+      "text": "PREVIOUS 5",
+      "style": {
+        "slice": [
+          10,
+          4,
+          4,
+          10
+        ],
+        "normal": "FFRGui/Main/mailprevbut.png",
+        "hover": "FFRGui/Main/mailprevbut.png",
+        "active": "FFRGui/Main/mailprevbut.png",
+        "fontSize": 10,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button101",
+      "type": "button",
+      "rect": {
+        "x": 446,
+        "y": 239,
+        "w": 120,
+        "h": 26
+      },
+      "text": "NEXT 5",
+      "style": {
+        "slice": [
+          4,
+          10,
+          4,
+          10
+        ],
+        "normal": "FFRGui/Main/mailnextbut.png",
+        "hover": "FFRGui/Main/mailnextbut.png",
+        "active": "FFRGui/Main/mailnextbut.png",
+        "fontSize": 10,
+        "textColor": "rgb(255, 255, 255)",
+        "hoverTextColor": "rgb(255, 255, 255)",
+        "activeTextColor": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Label102",
+      "type": "label",
+      "rect": {
+        "x": 266,
+        "y": 242,
+        "w": 30,
+        "h": 20
+      },
+      "text": "0",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Label103",
+      "type": "label",
+      "rect": {
+        "x": 286,
+        "y": 242,
+        "w": 60,
+        "h": 20
+      },
+      "text": "Emails",
+      "style": {
+        "size": 12,
+        "color": "rgb(255, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Plate104",
+      "type": "sliced",
+      "rect": {
+        "x": 6,
+        "y": 270,
+        "w": 560,
+        "h": 382
+      },
+      "texture": "FFRGui/Main/emaildataback.png",
+      "slice": [
+        11,
+        8,
+        11,
+        11
+      ]
+    },
+    {
+      "id": "Label105",
+      "type": "label",
+      "rect": {
+        "x": 26,
+        "y": 473,
+        "w": 525,
+        "h": 114
+      },
+      "text": "There is no message selected.",
+      "style": {
+        "size": 12,
+        "color": "rgb(204, 255, 255)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Plate106",
+      "type": "sliced",
+      "rect": {
+        "x": 31,
+        "y": 132,
+        "w": 308,
+        "h": 91
+      },
+      "texture": "FFRGui/Main/mbubble.png",
+      "slice": [
+        7,
+        8,
+        7,
+        7
+      ]
+    },
+    {
+      "id": "Label107",
+      "type": "label",
+      "rect": {
+        "x": 45,
+        "y": 141,
+        "w": 280,
+        "h": 70
+      },
+      "text": "I am glad to see you made it out of Tech Sqaure. Please come speak to me right away. We must rebuild the time machine to get you back to the past.",
+      "style": {
+        "size": 10,
+        "color": "rgb(0, 0, 0)",
+        "anchor": "MiddleCenter"
+      }
+    },
+    {
+      "id": "Button108",
+      "type": "button",
+      "rect": {
+        "x": 188,
+        "y": 226,
+        "w": 23,
+        "h": 23
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/close_normal.png",
+        "hover": "FFRGui/Main/close_normal.png",
+        "active": "FFRGui/Main/close_normal.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    },
+    {
+      "id": "Button109",
+      "type": "button",
+      "rect": {
+        "x": 955,
+        "y": 486,
+        "w": 38,
+        "h": 38
+      },
+      "text": "",
+      "style": {
+        "slice": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "normal": "FFRGui/Main/FirstUseIcon.png",
+        "hover": "FFRGui/Main/FirstUseIcon.png",
+        "active": "FFRGui/Main/FirstUseIcon.png",
+        "fontSize": 15,
+        "textColor": "rgb(221, 227, 236)",
+        "hoverTextColor": "rgb(221, 227, 236)",
+        "activeTextColor": "rgb(221, 227, 236)",
+        "anchor": "MiddleCenter",
+        "sound": "default"
+      }
+    }
+  ]
+}

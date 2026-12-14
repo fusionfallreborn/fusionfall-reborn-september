@@ -1,0 +1,112 @@
+[
+  {
+    "slug": "world-hud",
+    "title": "World HUD (player, minimap, chat, quickslots)",
+    "elements": 28,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "nanocom-menu",
+    "title": "Nanocom Menu",
+    "elements": 46,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "inventory",
+    "title": "MY STUFF (Inventory)",
+    "elements": 210,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "journal",
+    "title": "Mission Journal",
+    "elements": 29,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "item-collection",
+    "title": "Item Collection",
+    "elements": 31,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "email",
+    "title": "E-Mail",
+    "elements": 109,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "worldmap",
+    "title": "World Map",
+    "elements": 23,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "settings",
+    "title": "Settings",
+    "elements": 119,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "game-guide",
+    "title": "Game Guide",
+    "elements": 79,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  },
+  {
+    "slug": "gmpanel",
+    "title": "GM Panel (F4)",
+    "elements": 28,
+    "board": {
+      "x": 0,
+      "y": 0,
+      "w": 1000,
+      "h": 676
+    }
+  }
+]

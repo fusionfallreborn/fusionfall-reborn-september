@@ -1,0 +1,1 @@
+{"id":3271,"name":"Ranger Moira","comment":"","icon":{"type":10,"number":33,"custom":false},"spawns":1,"service":"","gives":0,"kind":"Mission giver","missions":[{"id":512,"name":"Get Reddy","level":2,"typeName":"Nano","role":"ends"}],"stock":{"sells":[],"trades":[]}}

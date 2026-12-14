@@ -1,0 +1,3 @@
+function e(e){let t=e.replace(/\r\n/g,`
+`),n=t.split(`
+`);if(n.length<2)return!1;if(/[\u2500-\u259f\u2800-\u28ff\u25a0-\u25ff]/.test(t))return!0;let r=t.replace(/\s/g,``);return r.length?1-(r.match(/[\p{L}\p{N}]/gu)??[]).length/r.length>=.35||n.filter(e=>/^ {2,}\S/.test(e)||/\S {2,}\S/.test(e)).length>=2&&n.length>=3:!1}function t(e){return e.split(/\r?\n/).reduce((e,t)=>Math.max(e,t.length),0)}export{t as n,e as t};

@@ -1,0 +1,2289 @@
+[
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/main.js?v=",
+    "source_file": "archive/blobs/9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "source_sha256": "9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "character_offset": 20519,
+    "end_offset": 20575,
+    "byte_offset": 20526,
+    "line": 454,
+    "column": 24,
+    "api_function": "save",
+    "function_name": "save",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/main.js?v=",
+    "source_file": "archive/blobs/9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "source_sha256": "9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "character_offset": 21923,
+    "end_offset": 21947,
+    "byte_offset": 21930,
+    "line": 484,
+    "column": 20,
+    "api_function": "save",
+    "function_name": "reset",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/main.js?v=",
+    "source_file": "archive/blobs/9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "source_sha256": "9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "character_offset": 25010,
+    "end_offset": 25047,
+    "byte_offset": 25017,
+    "line": 553,
+    "column": 28,
+    "api_function": "create",
+    "function_name": "newEffect",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/main.js?v=",
+    "source_file": "archive/blobs/9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "source_sha256": "9698075023c4e1892118630e77b55c1b029a1cc6979d0f6346a338cdd23057ef",
+    "character_offset": 28677,
+    "end_offset": 28706,
+    "byte_offset": 28684,
+    "line": 622,
+    "column": 32,
+    "api_function": "uploadTexture",
+    "function_name": "uploadTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "AwaitExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/sources.js",
+    "source_file": "archive/blobs/0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "source_sha256": "0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "character_offset": 1026,
+    "end_offset": 1039,
+    "byte_offset": 1026,
+    "line": 37,
+    "column": 40,
+    "api_function": "effects",
+    "function_name": "props",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/sources.js",
+    "source_file": "archive/blobs/0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "source_sha256": "0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "character_offset": 5531,
+    "end_offset": 5552,
+    "byte_offset": 5531,
+    "line": 151,
+    "column": 29,
+    "api_function": "mannequin",
+    "function_name": "mannequin",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "gender"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/effecteditor/sources.js",
+    "source_file": "archive/blobs/0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "source_sha256": "0a3032f07913a5bcf35fa4e3445a906099882c9ff917733d2f8cf0c838302bc8",
+    "character_offset": 6083,
+    "end_offset": 6097,
+    "byte_offset": 6083,
+    "line": 166,
+    "column": 36,
+    "api_function": "textures",
+    "function_name": "textures",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 2483,
+    "end_offset": 2497,
+    "byte_offset": 2483,
+    "line": 58,
+    "column": 63,
+    "api_function": "overlays",
+    "function_name": "showList",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 2545,
+    "end_offset": 2557,
+    "byte_offset": 2545,
+    "line": 58,
+    "column": 125,
+    "api_function": "status",
+    "function_name": "showList",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 4180,
+    "end_offset": 4200,
+    "byte_offset": 4180,
+    "line": 87,
+    "column": 24,
+    "api_function": "deleteOverlay",
+    "function_name": "showList",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "d"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 5219,
+    "end_offset": 5232,
+    "byte_offset": 5219,
+    "line": 100,
+    "column": 20,
+    "api_function": "restart",
+    "function_name": "showList",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 10035,
+    "end_offset": 10045,
+    "byte_offset": 10035,
+    "line": 202,
+    "column": 35,
+    "api_function": "npcs",
+    "function_name": "open",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 12994,
+    "end_offset": 13024,
+    "byte_offset": 12994,
+    "line": 259,
+    "column": 26,
+    "api_function": "saveOverlay",
+    "function_name": "save",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 13401,
+    "end_offset": 13442,
+    "byte_offset": 13401,
+    "line": 268,
+    "column": 28,
+    "api_function": "saveNpcs",
+    "function_name": "save",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/main.js?v=",
+    "source_file": "archive/blobs/87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "source_sha256": "87684d17cb77c268472d8b642f06432d9fd1f33149aca5985854241b09f0a09b",
+    "character_offset": 13653,
+    "end_offset": 13719,
+    "byte_offset": 13653,
+    "line": 272,
+    "column": 28,
+    "api_function": "saveCollision",
+    "function_name": "save",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "source_file": "archive/blobs/6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "source_sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "character_offset": 4469,
+    "end_offset": 4483,
+    "byte_offset": 4469,
+    "line": 86,
+    "column": 8,
+    "api_function": "overlays",
+    "function_name": "buildNav",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "source_file": "archive/blobs/6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "source_sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "character_offset": 44000,
+    "end_offset": 44063,
+    "byte_offset": 44000,
+    "line": 644,
+    "column": 66,
+    "api_function": "saveCollision",
+    "function_name": "render_config",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "source_file": "archive/blobs/6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "source_sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "character_offset": 44668,
+    "end_offset": 44680,
+    "byte_offset": 44668,
+    "line": 650,
+    "column": 8,
+    "api_function": "status",
+    "function_name": "render_config",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "source_file": "archive/blobs/6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "source_sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "character_offset": 45256,
+    "end_offset": 45269,
+    "byte_offset": 45256,
+    "line": 655,
+    "column": 151,
+    "api_function": "restart",
+    "function_name": "render_config",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/mapeditor/panels.js?v=",
+    "source_file": "archive/blobs/6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "source_sha256": "6013dd5dc0421d60de1070d9c8267937989f9949c2c5a2e56b8d428607200c50",
+    "character_offset": 45532,
+    "end_offset": 45559,
+    "byte_offset": 45532,
+    "line": 656,
+    "column": 166,
+    "api_function": "deleteOverlay",
+    "function_name": "render_config",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 884,
+    "end_offset": 895,
+    "byte_offset": 884,
+    "line": 27,
+    "column": 42,
+    "api_function": "props",
+    "function_name": "init",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 897,
+    "end_offset": 911,
+    "byte_offset": 897,
+    "line": 27,
+    "column": 55,
+    "api_function": "textures",
+    "function_name": "init",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 1217,
+    "end_offset": 1231,
+    "byte_offset": 1217,
+    "line": 35,
+    "column": 24,
+    "api_function": "textures",
+    "function_name": "refreshTextures",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 3254,
+    "end_offset": 3286,
+    "byte_offset": 3254,
+    "line": 86,
+    "column": 24,
+    "api_function": "uploadTexture",
+    "function_name": "putTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "dataUrl"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 5190,
+    "end_offset": 5218,
+    "byte_offset": 5190,
+    "line": 125,
+    "column": 24,
+    "api_function": "uploadTexture",
+    "function_name": "resizeTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 5584,
+    "end_offset": 5607,
+    "byte_offset": 5584,
+    "line": 134,
+    "column": 14,
+    "api_function": "deleteTexture",
+    "function_name": "deleteTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 7473,
+    "end_offset": 7515,
+    "byte_offset": 7473,
+    "line": 171,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "add",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [
+          "name",
+          "scale",
+          "kind",
+          "materials"
+        ],
+        "dynamic": false
+      },
+      {
+        "fields": [
+          "parts"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 8195,
+    "end_offset": 8237,
+    "byte_offset": 8195,
+    "line": 185,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "addBaked",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [
+          "name",
+          "scale",
+          "kind",
+          "materials"
+        ],
+        "dynamic": true
+      },
+      {
+        "fields": [
+          "parts"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 10095,
+    "end_offset": 10127,
+    "byte_offset": 10095,
+    "line": 227,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setRig",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "AwaitExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 10917,
+    "end_offset": 10949,
+    "byte_offset": 10917,
+    "line": 246,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setRigFit",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 12490,
+    "end_offset": 12522,
+    "byte_offset": 12490,
+    "line": 278,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setWeights",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "AwaitExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 13172,
+    "end_offset": 13204,
+    "byte_offset": 13172,
+    "line": 297,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setMeta",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 13322,
+    "end_offset": 13342,
+    "byte_offset": 13322,
+    "line": 303,
+    "column": 14,
+    "api_function": "deleteProp",
+    "function_name": "remove",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 18329,
+    "end_offset": 18361,
+    "byte_offset": 18329,
+    "line": 416,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setMaterial",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 18613,
+    "end_offset": 18645,
+    "byte_offset": 18613,
+    "line": 425,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setSlot",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 18925,
+    "end_offset": 18957,
+    "byte_offset": 18925,
+    "line": 435,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setFit",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 19686,
+    "end_offset": 19718,
+    "byte_offset": 19686,
+    "line": 455,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setKind",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 20057,
+    "end_offset": 20089,
+    "byte_offset": 20057,
+    "line": 468,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setAniStyle",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/custom.js",
+    "source_file": "archive/blobs/99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "source_sha256": "99bf6decd6de8e8b5415866bb9124552cc95d8b93ba97da82786cd2601b93022",
+    "character_offset": 21256,
+    "end_offset": 21288,
+    "byte_offset": 21256,
+    "line": 492,
+    "column": 14,
+    "api_function": "saveProp",
+    "function_name": "setScale",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "AwaitExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/hairwin.js",
+    "source_file": "archive/blobs/f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "source_sha256": "f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "character_offset": 16153,
+    "end_offset": 16180,
+    "byte_offset": 16153,
+    "line": 299,
+    "column": 28,
+    "api_function": "hairStyles",
+    "function_name": "styleList",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/hairwin.js",
+    "source_file": "archive/blobs/f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "source_sha256": "f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "character_offset": 36132,
+    "end_offset": 36181,
+    "byte_offset": 36132,
+    "line": 745,
+    "column": 31,
+    "api_function": "hairStylePlan",
+    "function_name": "apply",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/hairwin.js",
+    "source_file": "archive/blobs/f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "source_sha256": "f4d7a96de7d2859fa2d598ac9d7024c4a3c2634cf4ad7598002262a51f571f7c",
+    "character_offset": 37875,
+    "end_offset": 37927,
+    "byte_offset": 37875,
+    "line": 781,
+    "column": 31,
+    "api_function": "accessoryPlan",
+    "function_name": "applyAccessory",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "sex",
+          "level",
+          "equipType",
+          "aniStyle"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 24512,
+    "end_offset": 24593,
+    "byte_offset": 24512,
+    "line": 500,
+    "column": 36,
+    "api_function": "saveIcon",
+    "function_name": "openIconPanel",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 29184,
+    "end_offset": 29201,
+    "byte_offset": 29184,
+    "line": 584,
+    "column": 8,
+    "api_function": "iconPresets",
+    "function_name": "buildIconLook",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 30135,
+    "end_offset": 30185,
+    "byte_offset": 30135,
+    "line": 608,
+    "column": 32,
+    "api_function": "saveIconPreset",
+    "function_name": "buildIconLook",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 30717,
+    "end_offset": 30743,
+    "byte_offset": 30717,
+    "line": 620,
+    "column": 32,
+    "api_function": "deleteIconPreset",
+    "function_name": "buildIconLook",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 48911,
+    "end_offset": 48936,
+    "byte_offset": 48911,
+    "line": 1019,
+    "column": 28,
+    "api_function": "textureUses",
+    "function_name": "textureUses",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 51067,
+    "end_offset": 51105,
+    "byte_offset": 51067,
+    "line": 1063,
+    "column": 31,
+    "api_function": "hnpcEdit",
+    "function_name": "run",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "edit"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 51961,
+    "end_offset": 51998,
+    "byte_offset": 51961,
+    "line": 1083,
+    "column": 27,
+    "api_function": "hnpcEdit",
+    "function_name": "hnpcKeep",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": false
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 52354,
+    "end_offset": 52492,
+    "byte_offset": 52354,
+    "line": 1092,
+    "column": 27,
+    "api_function": "hnpcEdit",
+    "function_name": "hnpcRevert",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "clear"
+        ],
+        "dynamic": false
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 55792,
+    "end_offset": 55980,
+    "byte_offset": 55792,
+    "line": 1156,
+    "column": 35,
+    "api_function": "hnpcMake",
+    "function_name": "go",
+    "arguments": [
+      {
+        "fields": [
+          "action",
+          "gender",
+          "label"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 56633,
+    "end_offset": 56837,
+    "byte_offset": 56633,
+    "line": 1177,
+    "column": 27,
+    "api_function": "hnpcMake",
+    "function_name": "hnpcClone",
+    "arguments": [
+      {
+        "fields": [
+          "action",
+          "label",
+          "from"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 57056,
+    "end_offset": 57109,
+    "byte_offset": 57056,
+    "line": 1188,
+    "column": 27,
+    "api_function": "hnpcMake",
+    "function_name": "hnpcRename",
+    "arguments": [
+      {
+        "fields": [
+          "action",
+          "num",
+          "label"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 57620,
+    "end_offset": 57666,
+    "byte_offset": 57620,
+    "line": 1202,
+    "column": 14,
+    "api_function": "hnpcMake",
+    "function_name": "hnpcDelete",
+    "arguments": [
+      {
+        "fields": [
+          "action",
+          "num"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 58154,
+    "end_offset": 58216,
+    "byte_offset": 58154,
+    "line": 1217,
+    "column": 14,
+    "api_function": "saveNpcProps",
+    "function_name": "hnpcWears",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "hnpcNum"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 60705,
+    "end_offset": 60751,
+    "byte_offset": 60705,
+    "line": 1279,
+    "column": 35,
+    "api_function": "saveFit",
+    "function_name": "saveFit",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "gender"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "UnaryExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 61620,
+    "end_offset": 61656,
+    "byte_offset": 61620,
+    "line": 1298,
+    "column": 14,
+    "api_function": "saveItemTags",
+    "function_name": "saveTags",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 62386,
+    "end_offset": 62466,
+    "byte_offset": 62386,
+    "line": 1317,
+    "column": 14,
+    "api_function": "saveItemTrail",
+    "function_name": "saveTrail",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 64711,
+    "end_offset": 64902,
+    "byte_offset": 64711,
+    "line": 1366,
+    "column": 27,
+    "api_function": "saveItemRig",
+    "function_name": "rigFix",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "type",
+          "id",
+          "match",
+          "joints",
+          "strength",
+          "band",
+          "spread"
+        ],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "UnaryExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 65979,
+    "end_offset": 66019,
+    "byte_offset": 65979,
+    "line": 1389,
+    "column": 14,
+    "api_function": "saveTexSwap",
+    "function_name": "saveSwap",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "key"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 66413,
+    "end_offset": 66499,
+    "byte_offset": 66413,
+    "line": 1400,
+    "column": 14,
+    "api_function": "saveNpcProps",
+    "function_name": "saveShader",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "shader"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 68019,
+    "end_offset": 68061,
+    "byte_offset": 68019,
+    "line": 1434,
+    "column": 29,
+    "api_function": "saveItemIcon",
+    "function_name": "saveItemIcon",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "data"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 68845,
+    "end_offset": 68894,
+    "byte_offset": 68845,
+    "line": 1453,
+    "column": 27,
+    "api_function": "cloneItem",
+    "function_name": "cloneItem",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 88031,
+    "end_offset": 88096,
+    "byte_offset": 88031,
+    "line": 1844,
+    "column": 14,
+    "api_function": "saveNpcProps",
+    "function_name": "saveNpcScale",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [
+          "scale"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 88449,
+    "end_offset": 88500,
+    "byte_offset": 88449,
+    "line": 1854,
+    "column": 14,
+    "api_function": "saveItemTex",
+    "function_name": "saveItemTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 109131,
+    "end_offset": 109148,
+    "byte_offset": 109131,
+    "line": 2297,
+    "column": 27,
+    "api_function": "publishInfo",
+    "function_name": "publishDialog",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/main.js?v=",
+    "source_file": "archive/blobs/b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "source_sha256": "b6aa706a15eeeba889d6eeeaf7bec72302de133604b148a3cc48787ad2a6ea06",
+    "character_offset": 112259,
+    "end_offset": 112298,
+    "byte_offset": 112259,
+    "line": 2342,
+    "column": 37,
+    "api_function": "publish",
+    "function_name": "publishDialog",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 6160,
+    "end_offset": 6176,
+    "byte_offset": 6160,
+    "line": 135,
+    "column": 21,
+    "api_function": "characters",
+    "function_name": "characters",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 7647,
+    "end_offset": 7661,
+    "byte_offset": 7647,
+    "line": 166,
+    "column": 36,
+    "api_function": "palettes",
+    "function_name": "palettes",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 7786,
+    "end_offset": 7797,
+    "byte_offset": 7786,
+    "line": 172,
+    "column": 21,
+    "api_function": "items",
+    "function_name": "items",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 31745,
+    "end_offset": 31813,
+    "byte_offset": 31745,
+    "line": 708,
+    "column": 29,
+    "api_function": "dress",
+    "function_name": "buildItem",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 40340,
+    "end_offset": 40354,
+    "byte_offset": 40340,
+    "line": 898,
+    "column": 24,
+    "api_function": "npcProps",
+    "function_name": "npcProps",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 40600,
+    "end_offset": 40616,
+    "byte_offset": 40600,
+    "line": 905,
+    "column": 26,
+    "api_function": "modelProps",
+    "function_name": "modelProps",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 45052,
+    "end_offset": 45073,
+    "byte_offset": 45052,
+    "line": 995,
+    "column": 29,
+    "api_function": "hnpc",
+    "function_name": "buildHnpc",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 52514,
+    "end_offset": 52572,
+    "byte_offset": 52514,
+    "line": 1153,
+    "column": 29,
+    "api_function": "dress",
+    "function_name": "buildCustomBound",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "gender"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/sources.js",
+    "source_file": "archive/blobs/7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "source_sha256": "7840504e046357786ad7c9220a2d59dcf84c4548e6a3a02b883b4b8c9db84d30",
+    "character_offset": 58458,
+    "end_offset": 58516,
+    "byte_offset": 58458,
+    "line": 1287,
+    "column": 29,
+    "api_function": "dress",
+    "function_name": "buildCustomOnBody",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/xdtplan.js",
+    "source_file": "archive/blobs/9925d5dd12ca77fb361e70ff4188eb3d26bab745992d1a4b7bdce56d413100d1",
+    "source_sha256": "9925d5dd12ca77fb361e70ff4188eb3d26bab745992d1a4b7bdce56d413100d1",
+    "character_offset": 1509,
+    "end_offset": 1583,
+    "byte_offset": 1509,
+    "line": 34,
+    "column": 35,
+    "api_function": "hairStylePlan",
+    "function_name": "fetchPlan",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "BinaryExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "BinaryExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/modeleditor/xdtplan.js",
+    "source_file": "archive/blobs/9925d5dd12ca77fb361e70ff4188eb3d26bab745992d1a4b7bdce56d413100d1",
+    "source_sha256": "9925d5dd12ca77fb361e70ff4188eb3d26bab745992d1a4b7bdce56d413100d1",
+    "character_offset": 1634,
+    "end_offset": 1841,
+    "byte_offset": 1634,
+    "line": 37,
+    "column": 20,
+    "api_function": "accessoryPlan",
+    "function_name": "fetchPlan",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "slot"
+      },
+      {
+        "fields": [
+          "sex",
+          "level",
+          "equipType",
+          "aniStyle"
+        ],
+        "dynamic": false
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/main.js?v=",
+    "source_file": "archive/blobs/233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "source_sha256": "233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "character_offset": 11699,
+    "end_offset": 11739,
+    "byte_offset": 11699,
+    "line": 285,
+    "column": 18,
+    "api_function": "saveSwap",
+    "function_name": "saveSwap",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "key"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "LogicalExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/main.js?v=",
+    "source_file": "archive/blobs/233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "source_sha256": "233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "character_offset": 15082,
+    "end_offset": 15111,
+    "byte_offset": 15082,
+    "line": 355,
+    "column": 32,
+    "api_function": "uploadTexture",
+    "function_name": "uploadTexture",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "AwaitExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/main.js?v=",
+    "source_file": "archive/blobs/233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "source_sha256": "233068eb82eb62da299cf880884e298cdd5ce8bbf5e1dce82fc6df74751420d2",
+    "character_offset": 17212,
+    "end_offset": 17265,
+    "byte_offset": 17212,
+    "line": 400,
+    "column": 20,
+    "api_function": "saveModel",
+    "function_name": "saveDoc",
+    "arguments": [
+      {
+        "fields": [
+          "id"
+        ],
+        "dynamic": true
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/sources.js",
+    "source_file": "archive/blobs/e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "source_sha256": "e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "character_offset": 2075,
+    "end_offset": 2086,
+    "byte_offset": 2075,
+    "line": 54,
+    "column": 38,
+    "api_function": "nanos",
+    "function_name": "list",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/sources.js",
+    "source_file": "archive/blobs/e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "source_sha256": "e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "character_offset": 2651,
+    "end_offset": 2665,
+    "byte_offset": 2651,
+    "line": 71,
+    "column": 36,
+    "api_function": "textures",
+    "function_name": "textures",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/nanoeditor/sources.js",
+    "source_file": "archive/blobs/e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "source_sha256": "e671ac128a73384604d88bfaef08d00cd1fb2d04037bd885976d8f1f6cbad170",
+    "character_offset": 8355,
+    "end_offset": 8374,
+    "byte_offset": 8355,
+    "line": 192,
+    "column": 12,
+    "api_function": "model",
+    "function_name": "build",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/assetpicker.js?v=",
+    "source_file": "archive/blobs/2c37c1ee329d6a19fb9b30b29ce763a318470a141c349bed5aeeffe4c2c93a19",
+    "source_sha256": "2c37c1ee329d6a19fb9b30b29ce763a318470a141c349bed5aeeffe4c2c93a19",
+    "character_offset": 2313,
+    "end_offset": 2374,
+    "byte_offset": 2317,
+    "line": 51,
+    "column": 30,
+    "api_function": "listTextures",
+    "function_name": "refresh",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/assetpicker.js?v=",
+    "source_file": "archive/blobs/2c37c1ee329d6a19fb9b30b29ce763a318470a141c349bed5aeeffe4c2c93a19",
+    "source_sha256": "2c37c1ee329d6a19fb9b30b29ce763a318470a141c349bed5aeeffe4c2c93a19",
+    "character_offset": 3585,
+    "end_offset": 3613,
+    "byte_offset": 3589,
+    "line": 72,
+    "column": 16,
+    "api_function": "thumb",
+    "function_name": "refresh",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/itempicker.js?v=",
+    "source_file": "archive/blobs/304a5728ab4e1bcd824e49d75338f6586c904b2e0b29324f327db8d3d5510a1e",
+    "source_sha256": "304a5728ab4e1bcd824e49d75338f6586c904b2e0b29324f327db8d3d5510a1e",
+    "character_offset": 2291,
+    "end_offset": 2358,
+    "byte_offset": 2295,
+    "line": 51,
+    "column": 28,
+    "api_function": "listItems",
+    "function_name": "refresh",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "CallExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Literal"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/itempicker.js?v=",
+    "source_file": "archive/blobs/304a5728ab4e1bcd824e49d75338f6586c904b2e0b29324f327db8d3d5510a1e",
+    "source_sha256": "304a5728ab4e1bcd824e49d75338f6586c904b2e0b29324f327db8d3d5510a1e",
+    "character_offset": 4245,
+    "end_offset": 4263,
+    "byte_offset": 4249,
+    "line": 87,
+    "column": 16,
+    "api_function": "thumb",
+    "function_name": "refresh",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 4745,
+    "end_offset": 4755,
+    "byte_offset": 4747,
+    "line": 144,
+    "column": 21,
+    "api_function": "list",
+    "function_name": "showList",
+    "arguments": []
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 10239,
+    "end_offset": 10261,
+    "byte_offset": 10251,
+    "line": 255,
+    "column": 22,
+    "api_function": "del",
+    "function_name": "showList",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 12361,
+    "end_offset": 12374,
+    "byte_offset": 12373,
+    "line": 308,
+    "column": 26,
+    "api_function": "get",
+    "function_name": "openSaved",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 12562,
+    "end_offset": 12575,
+    "byte_offset": 12574,
+    "line": 317,
+    "column": 26,
+    "api_function": "get",
+    "function_name": "exportSaved",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 12906,
+    "end_offset": 12919,
+    "byte_offset": 12918,
+    "line": 328,
+    "column": 26,
+    "api_function": "get",
+    "function_name": "duplicateSaved",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "Identifier",
+        "parameter": "name"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 13001,
+    "end_offset": 13026,
+    "byte_offset": 13013,
+    "line": 331,
+    "column": 14,
+    "api_function": "save",
+    "function_name": "duplicateSaved",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  },
+  {
+    "source_url": "https://ffreborn.fubby.xyz/uieditor/main.js?v=",
+    "source_file": "archive/blobs/ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "source_sha256": "ac6e737168fcf9309ee6af8196933014782aa7b214b6a3aab8a3bf01fd64ded9",
+    "character_offset": 41952,
+    "end_offset": 41974,
+    "byte_offset": 41970,
+    "line": 1047,
+    "column": 26,
+    "api_function": "save",
+    "function_name": "saveDoc",
+    "arguments": [
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      },
+      {
+        "fields": [],
+        "dynamic": true,
+        "expression_type": "MemberExpression"
+      }
+    ]
+  }
+]
