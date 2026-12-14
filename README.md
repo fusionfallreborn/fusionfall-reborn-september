@@ -1,8 +1,8 @@
-# FusionFall Reborn (September Pure WebGL2 Build): Offline Singleplayer, Content Editors & OpenFusion Server Fork
+# FusionFall Reborn (September Pure WebGL2 Build): Play FusionFall Free Offline or in Browser + 5 Content Editors & Web/Wiki Archive
 
 <p align="center">
-  <strong>Dedicated pure WebGL2 / Three.js browser and offline build of FusionFall Reborn (September 2026 baseline, zero December WASM engine overhead).</strong><br>
-  Includes the standalone Windows desktop launcher, bundled C++17 OpenFusion server fork, pure WebGL2 / Three.js game client, all 393 original high-resolution UnityWeb game bundles, Levels 1-36, 229 Monster Cards, a Save Data Inspector, all <strong>5 recovered browser Content Editors</strong> (<code>editors/</code>), and the <strong>recovered Web, Staff Admin &amp; Wiki archive</strong> (<code>web-archive/</code>).
+  <strong>Dedicated pure WebGL2 / Three.js browser and offline edition of FusionFall Reborn (September 2026 baseline, zero December WASM engine overhead) with all 5 recovered browser Content Editors and the complete Web, Staff Admin &amp; Wiki archive.</strong><br>
+  Download FusionFall Reborn and play FusionFall free on localhost: includes the standalone Windows desktop launcher, bundled C++17 OpenFusion server fork, pure WebGL2 / Three.js game client, all 393 original high-resolution UnityWeb game bundles, Levels 1-36, 229 Monster Cards, a built-in Save Data Inspector, <strong>5 recovered 3D/UI Content Editors</strong> (<code>editors/</code>: Map, Model, Nano, Effect &amp; UI Studio + loopback <code>studio-server.py</code>), <strong>119 compiled Nuxt 3 bundles</strong> covering <strong>61 routes</strong> (24 <code>/admin/*</code> staff panels + 37 public/wiki screens), <strong>1,341 Wiki JSONs</strong>, <strong>46 promo media/artwork/font files</strong>, and the <strong>228-call-site HTTP API contract audit</strong> (<code>web-archive/</code>).
 </p>
 
 <p align="center">
@@ -10,12 +10,29 @@
     <img src="https://img.shields.io/badge/Download-September%20WebGL2%20v1.0.1-4cc71e?style=for-the-badge" alt="Download FusionFall Reborn September WebGL2 Release">
   </a>
   <img src="https://img.shields.io/badge/Engine-Pure%20WebGL2%20%2B%20Three.js-0f86cf?style=for-the-badge" alt="Pure WebGL2 and Three.js Engine">
+  <a href="#5-recovered-content-editors-staff-admin-frontends--wiki-archive">
+    <img src="https://img.shields.io/badge/Tools-5%20Browser%20Editors%20%2B%20Web%20Archive-f59e0b?style=for-the-badge" alt="5 Browser Content Editors and Web Archive">
+  </a>
   <img src="https://img.shields.io/badge/Platform-Windows%20x64%20%7C%20Browser%20%7C%20Linux%20Server-1b9aaa?style=for-the-badge" alt="Platform Windows x64 Browser and Linux">
   <img src="https://img.shields.io/badge/Levels-1--36%20Unlocked-3de9ff?style=for-the-badge" alt="Levels 1 to 36">
   <img src="https://img.shields.io/badge/Code%20License-MIT-86e83f?style=for-the-badge" alt="MIT License">
 </p>
 
-> **WebGL2 vs. December WASM:** This repository is the dedicated **pure WebGL2 / Three.js September edition** (pure JS renderer, classic September UI, original high-resolution UnityWeb textures, easy browser-first modding). Looking for the **December C++20 WebAssembly SIMD128 build** with December Nanos, gauntlets, Player Stores, hourly events, achievements, titles, and GPU World HUD? See **[fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn)**.
+<p align="center">
+  <a href="#quick-download-play-fusionfall-in-3-steps-windows-10--11-x64"><strong>Download &amp; Play Free</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#screenshots"><strong>Screenshots</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#5-recovered-content-editors-staff-admin-frontends--wiki-archive"><strong>5 Editors &amp; Web Archive</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#what-is-included-and-what-is-not"><strong>Features</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#running-or-building-from-source"><strong>Build &amp; Studio Launch</strong></a>
+  &nbsp;&middot;&nbsp;
+  <a href="#frequently-asked-questions"><strong>FAQ</strong></a>
+</p>
+
+> **Pure WebGL2 September vs. December WASM:** This repository is the dedicated **pure WebGL2 / Three.js September edition** (pure JS renderer, classic September UI, original high-resolution UnityWeb textures, straightforward browser-first modding, plus all 5 Content Editors & Web/Wiki archive). Looking for the **December C++20 WebAssembly SIMD128 build** with December Nanos, hollow-cuff gauntlets, Player Stores, hourly events, 247 achievements, titles, and raw December captures? See **[fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn)**.
 
 <p align="center">
   <img src="docs/screenshots/launcher-home.jpg" alt="FusionFall Reborn Singleplayer Launcher Home Screen" width="900">
@@ -53,9 +70,33 @@ Looking to **download FusionFall** or **download FusionFall Reborn** for instant
 
 ---
 
+## 5 Recovered Content Editors, Staff Admin Frontends & Wiki Archive
+
+Alongside the pure WebGL2 September game build, this repository preserves the complete browser modding studio and static public web/wiki/admin frontend archive for modders and preservationists.
+
+### 1. Browser Content Creation Studio (`editors/`)
+Launch all five recovered FusionFall Reborn editors locally on `127.0.0.1` (`powershell -ExecutionPolicy Bypass -File .\scripts\start-admin-editors.ps1` or `python3 -B editors/studio-server.py`, then open `http://127.0.0.1:8788/`):
+
+| Editor / Tool | Path | What You Can Build & Edit |
+| :--- | :--- | :--- |
+| **World & Map Overlay Editor** | `editors/captured/mapeditor/` | Terrain splats, water planes, sky & lighting presets, regions, FX boxes, custom props (includes the 1,511-entry `props_catalog.json` & `engine/p3wr9db.js`), collision, and NPC placements |
+| **Models & Items Editor** | `editors/captured/modeleditor/` | Item fits, FBX imports, hair rigging & weight painting, weapon trails, icon presets, textures, and Human NPC appearance recipes |
+| **Nano Editor** | `editors/captured/nanoeditor/` | Animated 3D Nano previews, clip retargeting, rig documents, texture swaps, and sound-event bindings |
+| **Effects Editor** | `editors/captured/effecteditor/` | Particle/VFX property overrides, custom effect definitions, presets, and textures with live mannequin preview |
+| **UI Layout Editor** | `editors/captured/uieditor/` | Visual HUD & menu layout canvas with all **11 recovered screen templates** (`world-hud`, `inventory`, `journal`, `worldmap`, `nanocom-menu`, `email`, `game-guide`, `gmpanel`, `item-collection`, `settings`, `catalog`) |
+| **Shared 3D Toolkit & Local Server** | `editors/captured/shared/` & `editors/studio-server.py` | Reusable Three.js viewport (`stage.js`), FBX loader (`fbx.js`), transform gizmos, drop uploader, and loopback-only draft server saving safely to `editors/.drafts/` |
+
+### 2. Recovered Website, Staff Admin Frontends, Wiki & Promo Media (`web-archive/`)
+- **119 Compiled Nuxt 3 Frontend Bundles (`web-archive/nuxt-frontend/_nuxt/`):** Preserves the compiled Vue/JS frontends for **all 61 website routes**, including **19 additional `/admin/*` staff & live-ops panels** beyond the 5 editors (Server Status, Online Players + Teleport, Players, Inventory, Item Owners, Live Player Stores/Stalls monitor, GM Mail with taros & items, Live Chat Tail & Search, Logs, Punishments/Spam, Character Name Approval queue, Bio Moderation queue, Comments & Forum moderation, News/Patch Notes composer, and Video manager) plus **37 public portal, wiki, leaderboard, forum & player-card routes** (`/card/:server/:id`).
+- **1,341 Captured Wiki JSON Files (`web-archive/wiki-data/`):** Structured `/api/wiki/*` data for items, missions, mobs, Nanos, and NPCs alongside static HTML page snapshots (`web-archive/html/`).
+- **46 Promo Media, Artwork & Font Files (`web-archive/assets/`):** Includes the captured promo video (`ffr-001-0284-111-edb377ba.mp4`), official event/boost artwork (`beka-event`, `server-boost`, launch & server backgrounds, story/overview art), and website fonts (`ChaletBook-Regular.ttf`).
+- **Full API Contract & Router Audit (`web-archive/contracts/`):** `CONTRACTS.md`, `contracts.json`, `editor-invocations.json`, `router-references.json`, and `API-AUDIT.md` documenting all **228 client HTTP call sites** across **189 endpoint families** (including **96 `/api/admin/*` endpoints**).
+
+---
+
 ## What Is Included (and What Is Not)
 
-This repository contains **only** the local game stack (**no public website files, no nginx/Apache configs, no external analytics, and no live-server credentials**):
+This repository contains **only** the local pure WebGL2 game stack, loopback content editors, and static public archive (**no live-server backend code, no nginx/Apache configs, no external analytics, and no live-server credentials**):
 
 - **Desktop Launcher (`launcher/`):** Custom Electron shell inspired by the classic FusionFall launcher aesthetic (`Jefferies` & `ChaletBook` fonts, frameless dark-glass top bar, Computress sidebar, instant **Play in Window** or **Open in Browser**, live **Save Data Inspector** with WAL-safe backups, JSON export, and server log drawer).
 - **OpenFusion / OpenFusionFall Server Fork (`server/`):** Clean, standalone C++17 game server derived from [OpenFusion](https://github.com/OpenFusionProject/OpenFusion) with **Reborn** table data, SQLite WAL storage, bcrypt authentication, security hardening, and crash/exploit fixes.
