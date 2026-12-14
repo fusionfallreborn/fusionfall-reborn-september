@@ -6,6 +6,9 @@
 </p>
 
 <p align="center">
+  <a href="https://fusionfallreborn.com/">
+    <img src="https://img.shields.io/badge/Official%20Site-fusionfallreborn.com-00b4d8?style=for-the-badge" alt="FusionFall Reborn Official Website fusionfallreborn.com">
+  </a>
   <a href="https://github.com/fusionfallreborn/fusionfall-reborn-september/releases/tag/v1.0.1">
     <img src="https://img.shields.io/badge/Download-September%20WebGL2%20v1.0.1-4cc71e?style=for-the-badge" alt="Download FusionFall Reborn September WebGL2 Release">
   </a>
@@ -31,6 +34,9 @@
   &nbsp;&middot;&nbsp;
   <a href="#frequently-asked-questions"><strong>FAQ</strong></a>
 </p>
+
+> **Official Website & Release Verification ([fusionfallreborn.com](https://fusionfallreborn.com/)):** **[fusionfallreborn.com](https://fusionfallreborn.com/)** is the sole official website for this open-source GitHub project — **[Download Windows v1.7.1](https://fusionfallreborn.com/download/)** &middot; **[Interactive 3D Character & Nano Wiki](https://fusionfallreborn.com/wiki/3d-models/)** &middot; **[Decompilation & 5 Modding Editors](https://fusionfallreborn.com/open-source-decomp-and-modding/)** &middot; **[Which Site Is Real? (Domain & SHA-256 Check)](https://fusionfallreborn.com/which-site-is-real/)** *(unaffiliated with any third-party `.net` websites using a similar name; for shared live browser multiplayer with friends, visit **[FusionFall Forever at fusionfall.org](https://fusionfall.org/play-fusionfall/)**)*.  
+
 
 > **Pure WebGL2 September vs. December WASM:** This repository is the dedicated **pure WebGL2 / Three.js September edition** (pure JS renderer, classic September UI, original high-resolution UnityWeb textures, straightforward browser-first modding, plus all 5 Content Editors & Web/Wiki archive). Looking for the **December C++20 WebAssembly SIMD128 build** with December Nanos, hollow-cuff gauntlets, Player Stores, hourly events, 247 achievements, titles, and raw December captures? See **[fusionfallreborn/fusionfall-reborn](https://github.com/fusionfallreborn/fusionfall-reborn)**.
 
