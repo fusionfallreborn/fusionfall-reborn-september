@@ -40,3 +40,16 @@ This repository is designed **localhost-first**: the desktop launcher and defaul
   ```
 - Never commit `*.db`, `*.db-wal`, `*.db-shm`, `config.ini`, `.env`, `.pem`, `.key`, `.pfx`, or personal save files.
 - To report a security issue, open a private security advisory on GitHub or open an issue without posting private credentials or exploit payloads against third-party servers.
+
+## 5. Official Website, Zero-Credential Policy & Release Verification
+
+- **Sole Official Project Website:** [https://fusionfallreborn.com/](https://fusionfallreborn.com/) (bidirectionally linked from [`github.com/fusionfallreborn`](https://github.com/fusionfallreborn))
+- **Zero-Account & Zero-Payment Policy:** `fusionfallreborn.com` collects **zero accounts, zero passwords, zero emails, and zero payments**. There is no registration form or store checkout anywhere on `fusionfallreborn.com`.
+- **Local Zero-Upload SHA-256 Checksum Verifier:** [https://fusionfallreborn.com/tools/verify-download/](https://fusionfallreborn.com/tools/verify-download/)
+- **Published Windows v1.7.1 Release Record (`814,176,298` bytes, commit `3fd65f5e756aeefa0c13d39f407428f0c7e79cca`):** [https://fusionfallreborn.com/releases/windows-1-7-1/](https://fusionfallreborn.com/releases/windows-1-7-1/)
+- **How to Spot a Fake Site or Unverified Download:** [https://fusionfallreborn.com/official/](https://fusionfallreborn.com/official/) · [Which Site Is Real?](https://fusionfallreborn.com/which-site-is-real/)
+- **Public SHA-256 Verification Manifest (GitHub Gist):** [https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a](https://gist.github.com/fusionfallreborn/9247837ccca4a694fe305ebed857b26a)
+
+```text
+5bb059f84da3b01c5565d5debc6a6424ad0b42521b9dd0e8405a8089bafd60c9  FusionFall-Reborn-December-v1.7.1-win64.zip
+```
